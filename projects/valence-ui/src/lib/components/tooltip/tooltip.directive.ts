@@ -1,4 +1,4 @@
-import { Directive, ElementRef, Input, OnDestroy, OnInit, inject } from '@angular/core';
+import { Directive, ElementRef, HostListener, Input, OnDestroy, Renderer2, inject } from '@angular/core';
 import { Overlay, OverlayRef } from '@angular/cdk/overlay';
 import { ComponentPortal } from '@angular/cdk/portal';
 import { Component, Input as ComponentInput } from '@angular/core';
@@ -32,22 +32,66 @@ export class TooltipViewComponent {
   @ComponentInput() text: string = '';
 }
 
+let usingKeyboard = false;
+let trackingInput = false;
+
+/** One listener pair for every tooltip: tells keyboard focus from focus a script gives back. */
+function trackInput() {
+  if (trackingInput || typeof document === 'undefined') return;
+  trackingInput = true;
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') usingKeyboard = true;
+  }, true);
+  document.addEventListener('pointerdown', () => (usingKeyboard = false), true);
+  document.addEventListener('mousedown', () => (usingKeyboard = false), true);
+}
+
 @Directive({
   selector: '[valTooltip]',
   standalone: true
 })
-export class TooltipDirective implements OnInit, OnDestroy {
+export class TooltipDirective implements OnDestroy {
   @Input('valTooltip') text: string = '';
   @Input() tooltipPosition: 'top' | 'bottom' | 'left' | 'right' = 'top';
 
   private overlay = inject(Overlay);
   private elementRef = inject(ElementRef);
+  private renderer = inject(Renderer2);
   private overlayRef: OverlayRef | null = null;
+  private stopEscape: (() => void) | null = null;
 
-  ngOnInit() {
-    const element = this.elementRef.nativeElement;
-    element.addEventListener('mouseenter', () => this.show());
-    element.addEventListener('mouseleave', () => this.hide());
+  @HostListener('mouseenter')
+  onMouseEnter() {
+    this.show();
+  }
+
+  constructor() {
+    trackInput();
+  }
+
+  /**
+   * Only keyboard focus opens it. Focus that a script gives back, as after closing a drawer that a
+   * click opened, would leave the tooltip open with no mouse to close it.
+   */
+  @HostListener('focusin')
+  onFocusIn() {
+    if (usingKeyboard) {
+      this.show();
+    }
+  }
+
+  // The mouse never leaves when the click opens a drawer or navigates, so a click closes it too.
+  @HostListener('mouseleave')
+  @HostListener('focusout')
+  @HostListener('click')
+  hide() {
+    this.stopEscape?.();
+    this.stopEscape = null;
+    if (this.overlayRef) {
+      this.overlayRef.detach();
+      this.overlayRef.dispose();
+      this.overlayRef = null;
+    }
   }
 
   ngOnDestroy() {
@@ -55,7 +99,7 @@ export class TooltipDirective implements OnInit, OnDestroy {
   }
 
   private show() {
-    if (!this.text) return;
+    if (!this.text || this.overlayRef) return;
 
     const positions = this.getPositions();
 
@@ -72,6 +116,9 @@ export class TooltipDirective implements OnInit, OnDestroy {
     const portal = new ComponentPortal(TooltipViewComponent);
     const componentRef = this.overlayRef.attach(portal);
     componentRef.instance.text = this.text;
+
+    // Listening only while it is open: a listener per tooltip would run a change detection each on every Escape.
+    this.stopEscape = this.renderer.listen('document', 'keydown.escape', () => this.hide());
   }
 
   private getPositions() {
@@ -116,14 +163,6 @@ export class TooltipDirective implements OnInit, OnDestroy {
           overlayY: 'bottom' as const,
           offsetY: -8
         }];
-    }
-  }
-
-  private hide() {
-    if (this.overlayRef) {
-      this.overlayRef.detach();
-      this.overlayRef.dispose();
-      this.overlayRef = null;
     }
   }
 }
