@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { ValenceConfigService } from 'valence-ui';
 import { CommonModule } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { ButtonComponent } from 'valence-ui';
@@ -94,7 +95,10 @@ import { ButtonComponent } from 'valence-ui';
   `]
 })
 export class HeaderComponent {
+  private readonly config = inject(ValenceConfigService);
+
   toggleTheme() {
-    document.body.classList.toggle('dark');
+    const theme = this.config.config().theme === 'dark' ? 'light' : 'dark';
+    this.config.updateConfig({ theme });
   }
 }

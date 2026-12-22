@@ -70,6 +70,8 @@
               }
             ],
             "styles": [
+              "projects/valence-ui/src/lib/themes/val/light.scss",
+              "projects/valence-ui/src/lib/themes/val/dark.scss",
               "projects/demo/src/styles.scss"
             ],
             "scripts": [],

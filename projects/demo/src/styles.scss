@@ -12,3 +12,27 @@
   border-radius: 16px;
   overflow: visible !important;
 }
+
+/* The demo frame writes its colors by hand: make it follow the dark theme too. */
+.val-theme-dark {
+  body,
+  .main-header,
+  [class*='val-doc-'] {
+    background: var(--val-bg-color) !important;
+    border-color: var(--val-border-color) !important;
+    color: var(--val-text-color) !important;
+  }
+
+  .logo-text {
+    color: var(--val-text-color) !important;
+  }
+
+  .main-nav a:not(.active),
+  .sidebar .nav-item:not(.active) {
+    color: var(--val-text-hint) !important;
+  }
+
+  .val-doc-preview-content :is(p, div)[style*='color'] {
+    color: inherit !important;
+  }
+}
