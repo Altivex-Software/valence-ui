@@ -64,4 +64,4 @@ $border-styles: (
   .val-border-#{$name} { border-style: #{$val} !important; }
 }
 
-.val-bg-light { background-color: #f8f9fa !important; }
+.val-bg-light { background-color: var(--val-bg-light, #f8f9fa) !important; }

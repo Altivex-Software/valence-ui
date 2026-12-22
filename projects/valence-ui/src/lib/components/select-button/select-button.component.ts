@@ -53,8 +53,8 @@ export interface SelectButtonOption<T = any> {
   styles: [`
     .val-select-button {
       display: inline-flex;
-      background: var(--bg-surface-subtle, #f1f5f9);
-      border: 1px solid var(--border-color, #e2e8f0);
+      background: var(--val-select-button-bg, var(--bg-surface-subtle, #f1f5f9));
+      border: 1px solid var(--val-select-button-border-color, var(--border-color, #e2e8f0));
       border-radius: var(--radius-md, 8px);
       padding: 3px;
       gap: 2px;
@@ -74,7 +74,7 @@ export interface SelectButtonOption<T = any> {
       padding: 6px 14px;
       font-size: 0.875rem;
       font-weight: 500;
-      color: var(--text-secondary, #64748b);
+      color: var(--val-select-button-color, var(--text-secondary, #64748b));
       background: transparent;
       border: none;
       border-radius: var(--radius-sm, 6px);
@@ -84,13 +84,13 @@ export interface SelectButtonOption<T = any> {
     }
 
     .val-select-button-item:hover:not(.val-select-button-item-disabled):not(.val-select-button-item-active) {
-      color: var(--text-primary, #1e293b);
-      background: rgba(255, 255, 255, 0.6);
+      color: var(--val-select-button-hover-color, var(--text-primary, #1e293b));
+      background: var(--val-select-button-hover-bg, rgba(255, 255, 255, 0.6));
     }
 
     .val-select-button-item-active {
-      color: var(--primary-color, #4f46e5);
-      background: var(--bg-surface, #ffffff);
+      color: var(--val-select-button-selected-color, var(--primary-color, #4f46e5));
+      background: var(--val-select-button-active-bg, var(--bg-surface, #ffffff));
       font-weight: 600;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
     }

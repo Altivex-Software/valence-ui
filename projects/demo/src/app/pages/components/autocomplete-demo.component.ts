@@ -29,7 +29,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             (completeMethod)="searchCountry($event)"
             placeholder="Escribe para buscar un país (ej: Ar...)">
           </val-autocomplete>
-          <p class="val-mt-4" style="font-size: 0.875rem; color: #64748b; margin-top: 0.75rem;">
+          <p class="val-mt-4" style="font-size: 0.875rem; color: var(--val-text-muted, #64748b); margin-top: 0.75rem;">
             País seleccionado: <code>{{ selectedCountry | json }}</code>
           </p>
         </div>
@@ -50,7 +50,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [dropdown]="true"
             placeholder="Buscar país...">
           </val-autocomplete>
-          <p class="val-mt-4" style="font-size: 0.875rem; color: #64748b; margin-top: 0.75rem;">
+          <p class="val-mt-4" style="font-size: 0.875rem; color: var(--val-text-muted, #64748b); margin-top: 0.75rem;">
             Objeto seleccionado: <code>{{ selectedAdvancedCountry | json }}</code>
           </p>
         </div>

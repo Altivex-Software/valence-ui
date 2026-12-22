@@ -79,8 +79,8 @@ export class KnobComponent implements ControlValueAccessor {
   size = input<number>(100);
   variant = input<'default' | 'flat' | 'outline'>('default');
   strokeWidth = input<number>(8);
-  valueColor = input<string>('#3b82f6');
-  rangeColor = input<string>('#e5e7eb');
+  valueColor = input<string>('var(--val-knob-value-color, #3b82f6)');
+  rangeColor = input<string>('var(--val-knob-range-color, #e5e7eb)');
   
   value = model<number>(0);
 

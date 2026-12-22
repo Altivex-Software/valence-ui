@@ -95,12 +95,12 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
@@ -119,7 +119,7 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     }
     .val-bg-cell-1 { background: #e0e7ff; color: #3730a3; border-color: #c7d2fe; }
     .val-bg-cell-2 { background: #e0f2fe; color: #0369a1; border-color: #bae6fd; }
-    .val-bg-cell-3 { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+    .val-bg-cell-3 { background: var(--val-surface-ground, #f1f5f9); color: var(--val-text-color, #334155); border-color: #cbd5e1; }
   `]
 })
 export class GridUtilityDemoComponent {

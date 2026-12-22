@@ -13,8 +13,8 @@
     opacity: 0.6;
     cursor: not-allowed;
     .val-input-mask-container {
-      background: #f3f4f6;
-      border-color: #d1d5db;
+      background: var(--val-input-mask-disabled-bg, #f3f4f6);
+      border-color: var(--val-input-mask-border-color, #d1d5db);
     }
   }
 
@@ -36,10 +36,10 @@
 
   /* Variantes */
   &.val-input-mask-filled .val-input-mask-container {
-    background: #f1f5f9;
+    background: var(--val-input-mask-filled-bg, #f1f5f9);
     border-color: transparent;
     &:hover:not(.val-input-mask-disabled) {
-      background: #e2e8f0;
+      background: var(--val-input-mask-filled-hover-bg, #e2e8f0);
     }
   }
 
@@ -47,7 +47,7 @@
     background: transparent;
     border-width: 1px;
     border-style: solid;
-    border-color: #d1d5db;
+    border-color: var(--val-input-mask-border-color, #d1d5db);
   }
 
   &.val-input-mask-oneLine .val-input-mask-container {
@@ -57,7 +57,7 @@
     border-right: none;
     border-radius: 0;
     border-bottom-width: 1px;
-    border-bottom-color: #d1d5db;
+    border-bottom-color: var(--val-input-mask-border-color, #d1d5db);
     
     &:focus-within {
       box-shadow: none;
@@ -77,11 +77,11 @@
       position: absolute;
       top: -10px;
       left: 10px;
-      background: white;
+      background: var(--val-input-mask-bg, white);
       padding: 0 4px;
       font-size: 0.75rem;
       font-weight: 500;
-      color: #6b7280;
+      color: var(--val-input-mask-label-color, #6b7280);
       z-index: 1;
       pointer-events: none;
       transition: color 0.2s;
@@ -112,7 +112,7 @@
       }
       
       &.val-input-mask-filled:focus-within .val-input-mask-container {
-        background: white;
+        background: var(--val-input-mask-bg, white);
         border-color: $color;
       }
     }
@@ -121,8 +121,8 @@
 
 .val-input-mask-container {
   display: flex;
-  background: white;
-  border: 1px solid var(--val-surface-200, #e2e8f0);
+  background: var(--val-input-mask-bg, white);
+  border: 1px solid var(--val-input-mask-border-color, var(--val-surface-200, #e2e8f0));
   border-radius: var(--radius-md, 0.375rem);
   transition: all 0.2s ease;
   overflow: hidden;
@@ -133,12 +133,12 @@
   border: none;
   background: transparent;
   font-size: 0.875rem;
-  color: var(--val-surface-900, #0f172a);
+  color: var(--val-input-mask-color, var(--val-surface-900, #0f172a));
   outline: none;
   min-width: 0;
 
   &::placeholder {
-    color: var(--val-surface-400, #94a3b8);
+    color: var(--val-input-mask-muted-color, var(--val-surface-400, #94a3b8));
   }
 
   &:disabled {

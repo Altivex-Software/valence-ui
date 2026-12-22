@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="otpTs">
         <div style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem;">
           <val-otp [(ngModel)]="otpValue"></val-otp>
-          <p style="font-size: 0.875rem; color: #475569;">Código ingresado: <b>{{ otpValue || 'Vacío' }}</b></p>
+          <p style="font-size: 0.875rem; color: var(--val-text-color, #475569);">Código ingresado: <b>{{ otpValue || 'Vacío' }}</b></p>
         </div>
       </app-doc-code>
 

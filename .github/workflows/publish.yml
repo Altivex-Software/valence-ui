@@ -32,6 +32,11 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Check colors and run the tests
+        run: |
+          npm run check:colors
+          npm run test:lib
+
       - name: Build valence-ui library
         run: npm run build:lib
 

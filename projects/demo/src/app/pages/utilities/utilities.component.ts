@@ -88,7 +88,7 @@ import { IconComponent } from 'valence-ui';
       height: calc(100vh - 140px);
       overflow-y: auto;
       padding-right: 1rem;
-      border-right: 1px solid #f1f5f9;
+      border-right: 1px solid var(--val-surface-border, #f1f5f9);
     }
     .nav {
       display: flex;
@@ -113,7 +113,7 @@ import { IconComponent } from 'valence-ui';
       gap: 0.5rem;
       padding: 0.5rem 0.75rem;
       border-radius: var(--radius-sm, 6px);
-      color: #475569;
+      color: var(--val-text-color, #475569);
       text-decoration: none;
       font-size: 0.9375rem;
       transition: all 0.2s;
@@ -123,7 +123,7 @@ import { IconComponent } from 'valence-ui';
       line-height: 1;
     }
     .nav-item:hover {
-      background-color: #f8fafc;
+      background-color: var(--val-surface-ground, #f8fafc);
       color: var(--val-primary, #0066ff);
     }
     .nav-item.active {
@@ -145,7 +145,7 @@ import { IconComponent } from 'valence-ui';
         height: auto;
         position: static;
         border-right: none;
-        border-bottom: 1px solid #f1f5f9;
+        border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
         padding-bottom: 1rem;
       }
     }

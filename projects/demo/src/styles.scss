@@ -12,3 +12,67 @@
   border-radius: 16px;
   overflow: visible !important;
 }
+
+/* The demo frame writes its colors by hand: make it follow the dark theme too. */
+.val-theme-dark {
+  body,
+  .main-header,
+  [class*='val-doc-'] {
+    background: var(--val-bg-color) !important;
+    border-color: var(--val-border-color) !important;
+    color: var(--val-text-color) !important;
+  }
+
+  .logo-text {
+    color: var(--val-text-color) !important;
+  }
+
+  .main-nav a:not(.active),
+  .sidebar .nav-item:not(.active) {
+    color: var(--val-text-hint) !important;
+  }
+
+  .val-doc-preview-content :is(p, div)[style*='color'] {
+    color: inherit !important;
+  }
+}
+
+/* Pastel samples and code chips of the utility pages: same hue, dimmed over the dark surface. */
+.val-theme-dark {
+  :is(.val-grid-cell, .val-box, .val-pad-preview, .val-size-bar, .val-disp-card, .val-resp-pill,
+    .val-css-preview, .val-anim-badge, app-tokens-utility-demo code) {
+    background: color-mix(in srgb, var(--val-primary, #0066ff) 22%, var(--val-bg-color)) !important;
+    border-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, var(--val-bg-color)) !important;
+    color: var(--val-text-color) !important;
+  }
+
+  .val-preview-card.val-bg-white,
+  .val-divide-y.val-bg-white {
+    background: var(--val-readonly-bg) !important;
+  }
+}
+
+/* API tables of the component pages. */
+.val-theme-dark :is(app-doc-api-table, [class*='val-doc-']) :is(th, code) {
+  background: var(--val-readonly-bg) !important;
+  border-color: var(--val-border-color) !important;
+  color: var(--val-text-color) !important;
+}
+
+.val-theme-dark .image-showcase-card {
+  background: var(--val-readonly-bg) !important;
+  border-color: var(--val-border-color) !important;
+}
+
+/* The API tables read legacy variables that no theme defines. */
+.val-theme-dark app-doc-api-table {
+  --text-primary: var(--val-text-color);
+  --text-secondary: var(--val-text-hint);
+  --border-color: var(--val-border-color);
+  --bg-surface: var(--val-bg-color);
+
+  td {
+    border-color: var(--val-border-color) !important;
+    color: var(--val-text-hint) !important;
+  }
+}

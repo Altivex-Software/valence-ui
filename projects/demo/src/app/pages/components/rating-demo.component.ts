@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="ratingTs">
         <div>
           <val-rating [(ngModel)]="value"></val-rating>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Puntuación actual: <b>{{ value }} / 5</b>
           </p>
         </div>

@@ -13,8 +13,8 @@ import { Component, Input as ComponentInput } from '@angular/core';
   `,
   styles: [`
     .val-tooltip {
-      background: #1e293b;
-      color: white;
+      background: var(--val-tooltip-bg, #1e293b);
+      color: var(--val-tooltip-color, white);
       padding: 6px 10px;
       border-radius: 4px;
       font-size: 0.75rem;

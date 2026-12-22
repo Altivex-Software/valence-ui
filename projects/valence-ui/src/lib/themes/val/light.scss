@@ -1,0 +1,20 @@
+@use 'components' as *;
+
+// Opt-in light theme: add the class val-theme-light to <html>, or use ValenceConfigService.
+// It never sets --val-primary, so the brand color of the application stays.
+:root.val-theme-light,
+.val-theme-light {
+  color-scheme: light;
+
+  --val-bg-color: #ffffff;
+  --val-readonly-bg: #f9fafb;
+  --val-text-color: #374151;
+  --val-text-hint: #6b7280;
+  --val-text-muted: #6b7280;
+  --val-placeholder-color: #9ca3af;
+  --val-border-color: #d1d5db;
+  --val-disabled-bg: #f3f4f6;
+  --val-disabled-text: #9ca3af;
+
+  @include component-colors;
+}

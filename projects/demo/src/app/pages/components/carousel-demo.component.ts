@@ -51,7 +51,7 @@ interface Product {
         description="Efecto 3D con rotación en el eje Y, escala prominente en el elemento central y selección directa al hacer clic."
         [html]="perspectiveHtml"
         [ts]="carouselTs">
-        <div style="background: #f8fafc; border-radius: 16px; padding: 2rem 1rem; border: 1px dashed #cbd5e1; overflow: hidden;">
+        <div style="background: var(--val-surface-ground, #f8fafc); border-radius: 16px; padding: 2rem 1rem; border: 1px dashed #cbd5e1; overflow: hidden;">
           <val-carousel 
             [value]="coloredCards" 
             effect="perspective" 
@@ -105,7 +105,7 @@ interface Product {
         description="Las tarjetas se apilan verticalmente simulando una baraja con elevación progresiva."
         [html]="cardsHtml"
         [ts]="carouselTs">
-        <div style="background: #f1f5f9; border-radius: 16px; padding: 2rem 1rem; overflow: hidden; display: flex; justify-content: center;">
+        <div style="background: var(--val-surface-ground, #f1f5f9); border-radius: 16px; padding: 2rem 1rem; overflow: hidden; display: flex; justify-content: center;">
           <div style="width: 360px;">
             <val-carousel 
               [value]="products" 
@@ -262,11 +262,11 @@ interface Product {
 
     // CARDS STACK STYLES
     .stack-card {
-      background: white;
+      background: var(--val-surface-card, white);
       border-radius: 16px;
       overflow: hidden;
       box-shadow: 0 12px 24px -6px rgba(0,0,0,0.15);
-      border: 1px solid #e2e8f0;
+      border: 1px solid var(--val-surface-border, #e2e8f0);
 
       .stack-img {
         width: 100%;
@@ -329,7 +329,7 @@ interface Product {
 
     .product-img-wrapper {
       position: relative;
-      background-color: #f8fafc;
+      background-color: var(--val-surface-ground, #f8fafc);
       overflow: hidden;
     }
 

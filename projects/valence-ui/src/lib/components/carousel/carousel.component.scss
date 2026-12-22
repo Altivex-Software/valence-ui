@@ -100,9 +100,9 @@
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 50%;
-    background-color: var(--val-surface-card, #ffffff);
-    color: var(--val-text-color, #334155);
-    border: 1px solid var(--val-surface-border, #e2e8f0);
+    background-color: var(--val-carousel-nav-bg, var(--val-surface-card, #ffffff));
+    color: var(--val-carousel-nav-color, var(--val-text-color, #334155));
+    border: 1px solid var(--val-carousel-nav-border-color, var(--val-surface-border, #e2e8f0));
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     cursor: pointer;
     transition: all 0.2s ease;
@@ -110,8 +110,8 @@
     flex-shrink: 0;
 
     &:hover:not(:disabled) {
-      background-color: var(--val-surface-hover, #f8fafc);
-      color: var(--val-primary, #0066ff);
+      background-color: var(--val-carousel-nav-hover-bg, var(--val-surface-hover, #f8fafc));
+      color: var(--val-carousel-nav-hover-color, var(--val-primary, #0066ff));
       transform: scale(1.08);
       box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
     }
@@ -123,7 +123,7 @@
     }
 
     &:focus-visible {
-      outline: 2px solid var(--val-primary, #0066ff);
+      outline: 2px solid var(--val-carousel-nav-focus-visible-outline-color, var(--val-primary, #0066ff));
       outline-offset: 2px;
     }
   }
@@ -155,18 +155,18 @@
         width: 1.75rem;
         height: 0.375rem;
         border-radius: 999px;
-        background-color: var(--val-surface-border, #cbd5e1);
+        background-color: var(--val-carousel-indicator-bg, var(--val-surface-border, #cbd5e1));
         border: none;
         padding: 0;
         cursor: pointer;
         transition: all 0.25s ease;
 
         &:hover {
-          background-color: var(--val-primary-300, #93c5fd);
+          background-color: var(--val-carousel-indicator-hover-bg, var(--val-primary-300, #93c5fd));
         }
 
         &.val-carousel-indicator-active {
-          background-color: var(--val-primary, #0066ff);
+          background-color: var(--val-carousel-indicator-active-bg, var(--val-primary, #0066ff));
           width: 2.5rem;
         }
       }

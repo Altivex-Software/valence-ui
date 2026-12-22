@@ -17,9 +17,9 @@
 
   // Color Variants
   &.val-toolbar--surface {
-    background-color: white;
-    color: #1e293b;
-    border: 1px solid #e2e8f0;
+    background-color: var(--val-toolbar-bg, white);
+    color: var(--val-toolbar-color, #1e293b);
+    border: 1px solid var(--val-toolbar-border-color, #e2e8f0);
     border-radius: 6px;
   }
 

@@ -11,7 +11,7 @@
   // Border logic moves to faces
   &.val-card--bordered .val-card__front,
   &.val-card--bordered .val-card__back {
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--val-card-border-color, #e2e8f0);
   }
 
   // Lift logic remains on host (container moves), but we need to ensure shadows update on faces?
@@ -69,7 +69,7 @@
     flex-direction: column;
     
     // Moved visuals here
-    background-color: white;
+    background-color: var(--val-card-bg, white);
     border-radius: var(--radius-md);
     box-shadow: var(--val-card-shadow);
     transition: box-shadow var(--transition);

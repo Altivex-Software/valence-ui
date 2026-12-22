@@ -9,9 +9,9 @@
   &-box {
     width: 20px;
     height: 20px;
-    border: 2px solid #cbd5e1;
+    border: 2px solid var(--val-checkbox-border-color, #cbd5e1);
     border-radius: var(--radius-sm);
-    background: white;
+    background: var(--val-checkbox-bg, white);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -59,13 +59,13 @@
     cursor: not-allowed;
     opacity: 0.6;
     .val-checkbox-box {
-      background: #f1f5f9;
+      background: var(--val-checkbox-disabled-bg, #f1f5f9);
     }
   }
 
   &-label {
     font-size: var(--font-size-base);
-    color: #334155;
+    color: var(--val-checkbox-label-color, #334155);
   }
 
   &:hover:not(.val-checkbox-disabled) .val-checkbox-box {

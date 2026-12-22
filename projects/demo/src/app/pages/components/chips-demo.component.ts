@@ -28,7 +28,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             placeholder="Escribe tecnologías (ej: Angular, TypeScript, SCSS)">
           </val-chips>
 
-          <div style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <div style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             <strong>Valores actuales:</strong> {{ skills | json }}
           </div>
         </div>
@@ -48,7 +48,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             placeholder="Máximo 4 categorías...">
           </val-chips>
 
-          <div style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <div style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             <strong>Chips ({{ categories.length }}/4):</strong> {{ categories | json }}
           </div>
         </div>

@@ -26,7 +26,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
             placeholder="Ingresa tu clave"
             [(ngModel)]="pass1">
           </val-password>
-          <p style="margin-top: 0.5rem; font-size: 0.8125rem; color: #64748b;">Valor actual: {{ pass1 }}</p>
+          <p style="margin-top: 0.5rem; font-size: 0.8125rem; color: var(--val-text-muted, #64748b);">Valor actual: {{ pass1 }}</p>
         </div>
       </app-doc-code>
 

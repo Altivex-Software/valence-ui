@@ -4,7 +4,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.4);
+  background: var(--val-dialog-mask-bg, rgba(0, 0, 0, 0.4));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -13,32 +13,32 @@
 }
 
 .val-dialog {
-  background: white;
-  border-radius: 8px;
+  background: var(--val-dialog-bg, white);
+  border-radius: var(--val-dialog-radius, 8px);
   display: flex;
   flex-direction: column;
   max-height: 90vh;
   position: relative;
 
   &-header {
-    padding: 1.5rem;
+    padding: var(--val-dialog-padding, 1.5rem);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 1px solid var(--val-dialog-border-color, #f1f5f9);
   }
 
   &-title {
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: #1e293b;
+    font-weight: var(--val-dialog-title-font-weight, 700);
+    font-size: var(--val-dialog-title-font-size, 1.25rem);
+    color: var(--val-dialog-title-color, #1e293b);
   }
 
   &-close {
     background: transparent;
     border: none;
     font-size: 1.5rem;
-    color: #64748b;
+    color: var(--val-dialog-close-color, #64748b);
     cursor: pointer;
     line-height: 1;
     width: 32px;
@@ -50,21 +50,21 @@
     transition: background 0.2s;
 
     &:hover {
-      background: #f1f5f9;
-      color: #334155;
+      background: var(--val-dialog-close-hover-bg, #f1f5f9);
+      color: var(--val-dialog-close-hover-color, #334155);
     }
   }
 
   &-content {
-    padding: 1.5rem;
+    padding: var(--val-dialog-padding, 1.5rem);
     overflow-y: auto;
-    color: #334155;
+    color: var(--val-dialog-color, #334155);
     line-height: normal;
   }
 
   &-footer {
-    padding: 1rem 1.5rem;
-    border-top: 1px solid #f1f5f9;
+    padding: var(--val-dialog-footer-padding, 1rem 1.5rem);
+    border-top: 1px solid var(--val-dialog-border-color, #f1f5f9);
     display: flex;
     justify-content: flex-end;
     gap: 0.5rem;

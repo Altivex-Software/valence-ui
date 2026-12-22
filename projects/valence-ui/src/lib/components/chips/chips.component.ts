@@ -64,9 +64,9 @@ import { IconComponent } from '../icon/icon.component';
       width: 100%;
       min-height: 40px;
       padding: 4px 8px;
-      border: 1px solid var(--border-color, #cbd5e1);
+      border: 1px solid var(--val-chips-border-color, var(--border-color, #cbd5e1));
       border-radius: var(--radius-md, 8px);
-      background-color: var(--bg-surface, #ffffff);
+      background-color: var(--val-chips-bg, var(--bg-surface, #ffffff));
       transition: border-color 0.2s, box-shadow 0.2s;
       cursor: text;
       box-sizing: border-box;
@@ -82,7 +82,7 @@ import { IconComponent } from '../icon/icon.component';
     }
 
     .val-chips-disabled {
-      background-color: var(--bg-disabled, #f1f5f9);
+      background-color: var(--val-chips-disabled-bg, var(--bg-disabled, #f1f5f9));
       cursor: not-allowed;
       opacity: 0.7;
     }
@@ -104,15 +104,15 @@ import { IconComponent } from '../icon/icon.component';
       padding: 2px 10px;
       font-size: 0.875rem;
       font-weight: 500;
-      color: var(--text-primary, #1e293b);
-      background: var(--primary-50, #eef2ff);
-      border: 1px solid var(--primary-200, #c7d2fe);
+      color: var(--val-chips-item-color, var(--text-primary, #1e293b));
+      background: var(--val-chips-item-bg, var(--primary-50, #eef2ff));
+      border: 1px solid var(--val-chips-item-border-color, var(--primary-200, #c7d2fe));
       border-radius: 9999px;
       transition: background-color 0.15s;
     }
 
     .val-chip-item:hover {
-      background: var(--primary-100, #e0e7ff);
+      background: var(--val-chips-item-hover-bg, var(--primary-100, #e0e7ff));
     }
 
     .val-chip-label {
@@ -128,7 +128,7 @@ import { IconComponent } from '../icon/icon.component';
       margin: 0;
       border: none;
       background: transparent;
-      color: var(--text-secondary, #64748b);
+      color: var(--val-chips-muted-color, var(--text-secondary, #64748b));
       cursor: pointer;
       border-radius: 50%;
       width: 16px;
@@ -158,13 +158,13 @@ import { IconComponent } from '../icon/icon.component';
       outline: none;
       background: transparent;
       font-size: 0.875rem;
-      color: var(--text-primary, #1e293b);
+      color: var(--val-chips-color, var(--text-primary, #1e293b));
       padding: 4px 0;
       font-family: inherit;
     }
 
     .val-chips-input::placeholder {
-      color: var(--text-muted, #94a3b8);
+      color: var(--val-chips-muted-color, var(--text-muted, #94a3b8));
     }
   `],
   providers: [

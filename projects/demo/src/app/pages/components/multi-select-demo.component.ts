@@ -28,7 +28,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [(value)]="selectedCities"
             placeholder="Seleccione ciudades">
           </val-multi-select>
-          <p class="val-mt-4" style="font-size: 0.875rem; color: #64748b; margin-top: 0.75rem;">
+          <p class="val-mt-4" style="font-size: 0.875rem; color: var(--val-text-muted, #64748b); margin-top: 0.75rem;">
             Valor seleccionado: <code>{{ selectedCities | json }}</code>
           </p>
         </div>

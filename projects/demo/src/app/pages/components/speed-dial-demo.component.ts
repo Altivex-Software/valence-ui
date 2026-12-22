@@ -44,7 +44,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Uso estándar del botón FAB flotante anclado en la esquina de la pantalla o contenedor, desplegándose verticalmente hacia arriba."
         [html]="basicHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 480px; min-height: 480px; width: 100%; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 480px; min-height: 480px; width: 100%; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <val-speed-dial 
             [model]="linearItems" 
             direction="up"
@@ -59,7 +59,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Muestra el despliegue lineal en las 4 direcciones principales hacia el interior del contenedor."
         [html]="linearHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 540px; min-height: 540px; width: 100%; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 540px; min-height: 540px; width: 100%; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <!-- Top: Despliegue Down -->
           <val-speed-dial 
             [model]="linearItems" 
@@ -96,7 +96,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Los elementos se distribuyen de forma equidistante en un círculo de 360° alrededor del botón central."
         [html]="circleHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 520px; min-height: 520px; width: 100%; display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 520px; min-height: 520px; width: 100%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <val-speed-dial 
             [model]="circleItems" 
             type="circle"
@@ -112,7 +112,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Los elementos se despliegan en un arco de 180° orientado hacia el área disponible según la dirección."
         [html]="semiCircleHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 560px; min-height: 560px; width: 100%; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 560px; min-height: 560px; width: 100%; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <!-- Top: Semicírculo Down -->
           <val-speed-dial 
             [model]="linearItems" 
@@ -161,7 +161,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Ideal para esquinas de la interfaz, desplegando los elementos en un arco de 90° orientado hacia el centro del contenedor."
         [html]="quarterCircleHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 540px; min-height: 540px; width: 100%; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 540px; min-height: 540px; width: 100%; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <!-- Top-Left -->
           <val-speed-dial 
             [model]="linearItems" 
@@ -206,7 +206,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Muestra etiquetas de texto descriptivas fijas junto a cada acción secundaria."
         [html]="labelsHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 500px; min-height: 500px; width: 100%; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 40px; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 500px; min-height: 500px; width: 100%; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 40px; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <val-speed-dial 
             [model]="crudItems" 
             direction="up" 
@@ -222,7 +222,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         description="Añade un fondo oscuro difuminado que cubre la pantalla al abrir el botón flotante para enfocar la atención."
         [html]="maskHtml"
         [ts]="speedDialTs">
-        <div style="position: relative; height: 480px; min-height: 480px; width: 100%; display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0; border-radius: 16px; background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
+        <div style="position: relative; height: 480px; min-height: 480px; width: 100%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 16px; background-color: var(--val-surface-ground, #f8fafc); background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px); background-size: 24px 24px;">
           <val-speed-dial 
             [model]="mediaItems" 
             type="circle"
@@ -256,9 +256,9 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
       display: block !important;
       box-sizing: border-box !important;
       overflow: visible !important;
-      border: 1px solid #e2e8f0 !important;
+      border: 1px solid var(--val-surface-border, #e2e8f0) !important;
       border-radius: 16px !important;
-      background-color: #f8fafc !important;
+      background-color: var(--val-surface-ground, #f8fafc) !important;
       background-image: radial-gradient(#cbd5e1 1.5px, transparent 1.5px) !important;
       background-size: 24px 24px !important;
     }

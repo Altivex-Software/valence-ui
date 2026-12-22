@@ -233,8 +233,8 @@ import { IconComponent } from 'valence-ui';
       letter-spacing: 0.05em;
     }
     .val-badge-ver {
-      background: #f1f5f9;
-      color: #64748b;
+      background: var(--val-surface-ground, #f1f5f9);
+      color: var(--val-text-muted, #64748b);
       font-size: 0.75rem;
       font-weight: 600;
       padding: 3px 8px;
@@ -243,18 +243,18 @@ import { IconComponent } from 'valence-ui';
     .val-page-title {
       font-size: 2.25rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.75rem 0;
     }
     .val-page-subtitle {
       font-size: 1.0625rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       line-height: 1.6;
       margin: 0;
     }
     .val-setup-card, .val-bp-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 12px;
       padding: 1.5rem;
       margin-bottom: 2rem;
@@ -273,12 +273,12 @@ import { IconComponent } from 'valence-ui';
     .val-setup-title, .val-card-title {
       font-size: 1.125rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
       margin: 0 0 0.25rem 0;
     }
     .val-setup-desc, .val-card-desc {
       font-size: 0.875rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       margin: 0;
     }
     .val-setup-grid {
@@ -294,7 +294,7 @@ import { IconComponent } from 'valence-ui';
     .val-setup-code-title {
       font-size: 0.8125rem;
       font-weight: 600;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin-bottom: 0.35rem;
     }
     .val-code-snippet {
@@ -318,20 +318,20 @@ import { IconComponent } from 'valence-ui';
       font-size: 0.875rem;
     }
     .val-bp-table th {
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       padding: 0.75rem 1rem;
       text-align: left;
       font-weight: 600;
-      color: #475569;
-      border-bottom: 1px solid #e2e8f0;
+      color: var(--val-text-color, #475569);
+      border-bottom: 1px solid var(--val-surface-border, #e2e8f0);
     }
     .val-bp-table td {
       padding: 0.75rem 1rem;
-      border-bottom: 1px solid #f1f5f9;
-      color: #334155;
+      border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
+      color: var(--val-text-color, #334155);
     }
     .val-bp-table code {
-      background: #f1f5f9;
+      background: var(--val-surface-ground, #f1f5f9);
       padding: 2px 6px;
       border-radius: 4px;
       color: var(--val-primary, #0066ff);
@@ -341,7 +341,7 @@ import { IconComponent } from 'valence-ui';
     .val-grid-section-title {
       font-size: 1.25rem;
       font-weight: 700;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 2rem 0 1rem 0;
     }
     .val-cards-deck {
@@ -351,8 +351,8 @@ import { IconComponent } from 'valence-ui';
       margin-bottom: 3rem;
     }
     .val-nav-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 10px;
       padding: 1.25rem;
       text-decoration: none;
@@ -372,12 +372,12 @@ import { IconComponent } from 'valence-ui';
     .val-nav-card h4 {
       font-size: 1rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
       margin: 0 0 0.35rem 0;
     }
     .val-nav-card p {
       font-size: 0.8125rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       margin: 0;
       line-height: 1.5;
     }

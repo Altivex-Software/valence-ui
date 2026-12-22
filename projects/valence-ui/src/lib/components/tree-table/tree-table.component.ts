@@ -112,9 +112,9 @@ interface FlattenedRow {
     .val-tree-table-wrapper {
       width: 100%;
       overflow-x: auto;
-      border: 1px solid var(--border-color, #e2e8f0);
+      border: 1px solid var(--val-tree-table-border-color, var(--border-color, #e2e8f0));
       border-radius: var(--radius-md, 8px);
-      background: var(--bg-surface, #ffffff);
+      background: var(--val-tree-table-bg, var(--bg-surface, #ffffff));
     }
 
     .val-tree-table {
@@ -125,43 +125,43 @@ interface FlattenedRow {
     }
 
     .val-tree-table-thead {
-      background: var(--bg-surface-subtle, #f8fafc);
-      border-bottom: 1px solid var(--border-color, #e2e8f0);
+      background: var(--val-tree-table-header-bg, var(--bg-surface-subtle, #f8fafc));
+      border-bottom: 1px solid var(--val-tree-table-border-color, var(--border-color, #e2e8f0));
     }
 
     .val-tree-table-th {
       padding: 12px 16px;
       font-weight: 600;
-      color: var(--text-secondary, #475569);
+      color: var(--val-tree-table-header-color, var(--text-secondary, #475569));
       user-select: none;
     }
 
     .val-tree-table-tbody {
-      divide-y: 1px solid var(--border-color, #f1f5f9);
+      divide-y: 1px solid var(--val-tree-table-border-color, var(--border-color, #f1f5f9));
     }
 
     .val-tree-table-tr {
-      border-bottom: 1px solid var(--border-color, #f1f5f9);
+      border-bottom: 1px solid var(--val-tree-table-border-color, var(--border-color, #f1f5f9));
       transition: background-color 0.15s ease-in-out;
       cursor: pointer;
     }
 
     .val-tree-table-tr:hover {
-      background-color: var(--bg-surface-hover, #f8fafc);
+      background-color: var(--val-tree-table-hover-bg, var(--bg-surface-hover, #f8fafc));
     }
 
     .val-tree-table-tr-selected {
-      background-color: var(--primary-50, #eef2ff) !important;
+      background-color: var(--val-tree-table-selected-bg, var(--primary-50, #eef2ff)) !important;
       color: var(--primary-color, #4f46e5);
     }
 
     .val-tree-table-striped .val-tree-table-tbody .val-tree-table-tr:nth-child(even):not(.val-tree-table-tr-selected) {
-      background-color: var(--bg-surface-alt, #fafafa);
+      background-color: var(--val-tree-table-stripe-bg, var(--bg-surface-alt, #fafafa));
     }
 
     .val-tree-table-td {
       padding: 10px 16px;
-      color: var(--text-primary, #1e293b);
+      color: var(--val-tree-table-color, var(--text-primary, #1e293b));
       vertical-align: middle;
     }
 
@@ -180,15 +180,15 @@ interface FlattenedRow {
       border: none;
       background: transparent;
       border-radius: var(--radius-sm, 4px);
-      color: var(--text-secondary, #64748b);
+      color: var(--val-tree-table-muted-color, var(--text-secondary, #64748b));
       cursor: pointer;
       padding: 0;
       transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s;
     }
 
     .val-tree-toggler:hover {
-      background: rgba(0, 0, 0, 0.05);
-      color: var(--text-primary, #1e293b);
+      background: var(--val-tree-table-toggler-hover-bg, rgba(0, 0, 0, 0.05));
+      color: var(--val-tree-table-color, var(--text-primary, #1e293b));
     }
 
     .val-tree-toggler-expanded {
@@ -213,7 +213,7 @@ interface FlattenedRow {
     .val-tree-table-empty {
       padding: 2rem;
       text-align: center;
-      color: var(--text-muted, #94a3b8);
+      color: var(--val-tree-table-muted-color, var(--text-muted, #94a3b8));
       font-style: italic;
     }
   `],

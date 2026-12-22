@@ -24,24 +24,24 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         <div style="width: 100%;">
           <val-stepper [headerNavigation]="true">
             <val-step label="Cuenta">
-              <div style="padding: 1.5rem; background: #ffffff; border-radius: 8px; border: 1px solid #e2e8f0; margin-top: 1rem;">
+              <div style="padding: 1.5rem; background: var(--val-surface-card, #ffffff); border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0); margin-top: 1rem;">
                 <h3 style="margin-top: 0;">Paso 1: Datos de Usuario</h3>
-                <p style="color: #64748b; font-size: 0.875rem;">Ingresa tu correo y define tus credenciales de acceso.</p>
+                <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Ingresa tu correo y define tus credenciales de acceso.</p>
               </div>
             </val-step>
             <val-step label="Perfil">
-              <div style="padding: 1.5rem; background: #ffffff; border-radius: 8px; border: 1px solid #e2e8f0; margin-top: 1rem;">
+              <div style="padding: 1.5rem; background: var(--val-surface-card, #ffffff); border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0); margin-top: 1rem;">
                 <h3 style="margin-top: 0;">Paso 2: Información Personal</h3>
-                <p style="color: #64748b; font-size: 0.875rem;">Completa tus datos profesionales y preferencias de cuenta.</p>
+                <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Completa tus datos profesionales y preferencias de cuenta.</p>
               </div>
             </val-step>
             <val-step label="Finalizar">
-              <div style="padding: 1.5rem; background: #ffffff; border-radius: 8px; border: 1px solid #e2e8f0; margin-top: 1rem; text-align: center;">
+              <div style="padding: 1.5rem; background: var(--val-surface-card, #ffffff); border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0); margin-top: 1rem; text-align: center;">
                 <div style="margin-bottom: 0.5rem;">
                   <val-icon name="check-circle" size="3xl" color="success"></val-icon>
                 </div>
                 <h3 style="margin-top: 0;">¡Todo listo!</h3>
-                <p style="color: #64748b; font-size: 0.875rem;">Tu proceso de configuración se ha completado con éxito.</p>
+                <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Tu proceso de configuración se ha completado con éxito.</p>
               </div>
             </val-step>
           </val-stepper>

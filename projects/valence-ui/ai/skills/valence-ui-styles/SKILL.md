@@ -13,10 +13,10 @@ Global styles must be imported once in the root `src/styles.scss`:
 ```scss
 @use 'valence-ui/styles/main.scss';
 
-// Optional theme selection (light by default)
-@use 'valence-ui/themes/light/theme-light.scss';
-// or dark theme:
-// @use 'valence-ui/themes/dark/theme-dark.scss';
+// Optional light and dark themes: switch with ValenceConfigService.updateConfig({ theme: 'dark' })
+// or the class val-theme-light / val-theme-dark on <html>.
+@use 'valence-ui/themes/val/light.scss';
+@use 'valence-ui/themes/val/dark.scss';
 ```
 
 ---
@@ -136,3 +136,12 @@ Scale values:
 * **Focus Rings:** `val-ring`, `val-ring-primary`, `val-ring-offset`
 * **Shadows:** `val-shadow-none`, `val-shadow-sm`, `val-shadow-md`, `val-shadow-lg`, `val-shadow-xl`
 * **Transitions:** `val-transition-all`, `val-duration-200`, `val-duration-300`, `val-ease-in-out`
+
+---
+
+## Theming rules
+
+* Never write a color by hand. Read a variable with the light value as fallback: `var(--val-surface-card, #ffffff)`, `var(--val-surface-border, #e2e8f0)`, `var(--val-text-color, #1e293b)`.
+* Brand and shape changes go in one global stylesheet under `html:root` (`--val-primary`, `--val-button-*`, `--val-input-*`, `--val-table-*`, ...).
+* A themed color is overridden on the theme class (`:root.val-theme-dark`), which outranks `html:root`.
+* `val-bg-light` follows the theme; `val-bg-white` is always white.
