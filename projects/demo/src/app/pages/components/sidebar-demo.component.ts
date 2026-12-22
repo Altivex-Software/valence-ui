@@ -31,25 +31,25 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
 
       <val-sidebar [(visible)]="left" position="left" header="Menú Lateral">
         <div style="padding: 1rem 0;">
-          <p style="color: #64748b; font-size: 0.875rem;">Panel desplegado desde la izquierda.</p>
+          <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Panel desplegado desde la izquierda.</p>
         </div>
       </val-sidebar>
 
       <val-sidebar [(visible)]="right" position="right" header="Notificaciones">
         <div style="padding: 1rem 0;">
-          <p style="color: #64748b; font-size: 0.875rem;">Panel de notificaciones desde la derecha.</p>
+          <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Panel de notificaciones desde la derecha.</p>
         </div>
       </val-sidebar>
 
       <val-sidebar [(visible)]="top" position="top" header="Banner Superior">
         <div style="padding: 1rem 0;">
-          <p style="color: #64748b; font-size: 0.875rem;">Contenido emergente desde la parte superior.</p>
+          <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Contenido emergente desde la parte superior.</p>
         </div>
       </val-sidebar>
 
       <val-sidebar [(visible)]="bottom" position="bottom" header="Panel Inferior">
         <div style="padding: 1rem 0;">
-          <p style="color: #64748b; font-size: 0.875rem;">Panel modal deslizable desde abajo.</p>
+          <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Panel modal deslizable desde abajo.</p>
         </div>
       </val-sidebar>
 

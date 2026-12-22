@@ -56,12 +56,12 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }

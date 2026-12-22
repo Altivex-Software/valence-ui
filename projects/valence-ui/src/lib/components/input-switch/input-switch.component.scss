@@ -2,7 +2,7 @@
   display: inline-block;
   width: 42px;
   height: 24px;
-  background: #cbd5e1;
+  background: var(--val-switch-bg, #cbd5e1);
   border-radius: 30px;
   position: relative;
   cursor: pointer;
@@ -15,34 +15,34 @@
     left: 3px;
     width: 18px;
     height: 18px;
-    background: white;
+    background: var(--val-switch-slider-bg, white);
     border-radius: 50%;
     transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15), 0 1px 2px rgba(0, 0, 0, 0.1);
   }
 
   &-checked {
-    background-color: var(--val-primary, #3b82f6);
+    background-color: var(--val-switch-checked-bg, var(--val-primary, #3b82f6));
 
     &.val-input-switch--primary {
-      background-color: var(--val-primary, #3b82f6);
+      background-color: var(--val-switch-checked-primary-bg, var(--val-switch-checked-bg, var(--val-primary, #3b82f6)));
     }
     &.val-input-switch--secondary {
-      background-color: var(--val-secondary, #64748b);
+      background-color: var(--val-switch-checked-secondary-bg, var(--val-switch-checked-bg, var(--val-secondary, #64748b)));
     }
     &.val-input-switch--success {
-      background-color: var(--val-success, #22c55e);
+      background-color: var(--val-switch-checked-success-bg, var(--val-switch-checked-bg, var(--val-success, #22c55e)));
     }
     &.val-input-switch--danger,
     &.val-input-switch--error {
-      background-color: var(--val-danger, #ef4444);
+      background-color: var(--val-switch-checked-error-bg, var(--val-switch-checked-bg, var(--val-danger, #ef4444)));
     }
     &.val-input-switch--warning,
     &.val-input-switch--warn {
-      background-color: var(--val-warning, #f59e0b);
+      background-color: var(--val-switch-checked-warn-bg, var(--val-switch-checked-bg, var(--val-warning, #f59e0b)));
     }
     &.val-input-switch--info {
-      background-color: var(--val-info, #06b6d4);
+      background-color: var(--val-switch-checked-info-bg, var(--val-switch-checked-bg, var(--val-info, #06b6d4)));
     }
 
     .val-input-switch-slider {

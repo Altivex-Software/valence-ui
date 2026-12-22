@@ -166,7 +166,7 @@ export interface CodeTab {
 
     .val-doc-preview-content {
       padding: 2rem;
-      background-color: #f8fafc;
+      background-color: var(--val-surface-ground, #f8fafc);
       background-image: radial-gradient(#e2e8f0 1.2px, transparent 1.2px);
       background-size: 16px 16px;
       min-height: 80px;

@@ -26,10 +26,10 @@ export interface TimelineItem {
           <div class="val-timeline-event-separator">
             <div 
               class="val-timeline-event-marker" 
-              [style.background-color]="item.color || '#3b82f6'">
+              [style.background-color]="item.color || 'var(--val-timeline-marker-bg, #3b82f6)'">
               @if (item.icon) {
                 <span class="val-timeline-icon">
-                  <val-icon [name]="$any(item.icon)" size="xs" color="white"></val-icon>
+                  <val-icon [name]="$any(item.icon)" size="xs" color="currentColor"></val-icon>
                 </span>
               }
             </div>

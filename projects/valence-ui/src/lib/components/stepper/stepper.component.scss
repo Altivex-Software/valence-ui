@@ -24,23 +24,23 @@
   &--active {
     opacity: 1;
     .val-stepper__icon {
-      background-color: var(--val-primary-color, #007bff);
-      color: white;
-      border-color: var(--val-primary-color, #007bff);
+      background-color: var(--val-stepper-active-icon-bg, var(--val-primary-color, #007bff));
+      color: var(--val-stepper-active-icon-color, white);
+      border-color: var(--val-stepper-active-icon-border-color, var(--val-primary-color, #007bff));
       transform: scale(1.1);
     }
     .val-stepper__label {
         font-weight: 600;
-        color: var(--val-text-primary, #111);
+        color: var(--val-stepper-active-label-color, var(--val-text-primary, #111));
     }
   }
 
   &--completed {
     opacity: 1;
      .val-stepper__icon {
-      background-color: var(--val-success-color, #28a745);
-      border-color: var(--val-success-color, #28a745);
-      color: white;
+      background-color: var(--val-stepper-completed-icon-bg, var(--val-success-color, #28a745));
+      border-color: var(--val-stepper-completed-icon-border-color, var(--val-success-color, #28a745));
+      color: var(--val-stepper-completed-icon-color, white);
     }
   }
 
@@ -64,13 +64,13 @@
   height: 32px;
   border-radius: 50%;
   background-color: transparent;
-  border: 2px solid var(--val-border-color, #ccc);
+  border: 2px solid var(--val-stepper-icon-border-color, var(--val-border-color, #ccc));
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 600;
   font-size: 0.9rem;
-  color: var(--val-text-secondary, #666);
+  color: var(--val-stepper-icon-color, var(--val-text-secondary, #666));
   transition: all 0.2s ease;
   flex-shrink: 0;
 }
@@ -82,18 +82,18 @@
 
 .val-stepper__label {
   font-size: 1rem;
-  color: var(--val-text-secondary, #666);
+  color: var(--val-stepper-label-color, var(--val-text-secondary, #666));
 }
 
 .val-stepper__optional {
     font-size: 0.75rem;
-    color: var(--val-text-muted, #999);
+    color: var(--val-stepper-optional-color, var(--val-text-muted, #999));
 }
 
 .val-stepper__line {
   flex: 1;
   height: 2px;
-  background-color: var(--val-border-color, #e0e0e0);
+  background-color: var(--val-stepper-line-bg, var(--val-border-color, #e0e0e0));
   margin: 0 1rem;
   min-width: 20px;
 }
@@ -101,7 +101,7 @@
 .val-stepper__content {
   padding: 1rem;
   min-height: 100px;
-  border: 1px solid var(--val-border-color, #eee);
+  border: 1px solid var(--val-stepper-content-border-color, var(--val-border-color, #eee));
   border-radius: var(--val-border-radius, 8px);
   position: relative;
   overflow: hidden;
@@ -155,7 +155,7 @@
 
 .val-stepper__vertical-line {
   width: 2px;
-  background-color: var(--val-border-color, #e0e0e0);
+  background-color: var(--val-stepper-vertical-line-bg, var(--val-border-color, #e0e0e0));
   margin-right: 1.5rem; // Space between line and content
   flex-shrink: 0;
   min-height: 1rem;

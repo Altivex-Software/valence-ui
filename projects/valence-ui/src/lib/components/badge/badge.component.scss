@@ -16,7 +16,7 @@
     right: 0;
     transform: translate(50%, -50%);
     z-index: 10;
-    border: 2px solid #ffffff; 
+    border: 2px solid var(--val-badge-overlay-border-color, #ffffff); 
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
   }
@@ -62,28 +62,28 @@
 
 // Severity Classes (using CSS variables)
 :host {
-  &.val-badge--primary { --badge-color: var(--val-primary); }
-  &.val-badge--secondary { --badge-color: var(--val-secondary); }
-  &.val-badge--success { --badge-color: var(--val-success); --badge-text-color: white; }
-  &.val-badge--warning, &.val-badge--warn { --badge-color: var(--val-warning); --badge-text-color: #212529; }
-  &.val-badge--error, &.val-badge--danger { --badge-color: var(--val-danger); --badge-text-color: white; }
-  &.val-badge--info { --badge-color: var(--val-info); --badge-text-color: #212529; }
+  &.val-badge--primary { --badge-color: var(--val-badge-primary-bg, var(--val-primary)); }
+  &.val-badge--secondary { --badge-color: var(--val-badge-secondary-bg, var(--val-secondary)); }
+  &.val-badge--success { --badge-color: var(--val-badge-success-bg, var(--val-success)); --badge-text-color: var(--val-badge-success-color, white); }
+  &.val-badge--warning, &.val-badge--warn { --badge-color: var(--val-badge-warning-bg, var(--val-warning)); --badge-text-color: var(--val-badge-warning-color, #212529); }
+  &.val-badge--error, &.val-badge--danger { --badge-color: var(--val-badge-error-bg, var(--val-danger)); --badge-text-color: var(--val-badge-error-color, white); }
+  &.val-badge--info { --badge-color: var(--val-badge-info-bg, var(--val-info)); --badge-text-color: var(--val-badge-info-color, #212529); }
 
   &.val-badge--filled {
-    background-color: var(--badge-color);
-    color: var(--badge-text-color, white);
+    background-color: var(--val-badge-filled-bg, var(--badge-color));
+    color: var(--val-badge-filled-color, var(--badge-text-color, white));
     border: 1px solid transparent;
   }
   
   &.val-badge--outlined {
     background-color: transparent;
-    color: var(--badge-color);
-    border: 1px solid var(--badge-color);
+    color: var(--val-badge-outlined-color, var(--badge-color));
+    border: 1px solid var(--val-badge-outlined-border-color, var(--badge-color));
   }
   
   &.val-badge--flat {
-    background-color: color-mix(in srgb, var(--badge-color), transparent 85%);
-    color: var(--badge-color);
+    background-color: var(--val-badge-flat-bg, color-mix(in srgb, var(--badge-color), transparent 85%));
+    color: var(--val-badge-flat-color, var(--badge-color));
     border: 1px solid transparent;
   }
 }

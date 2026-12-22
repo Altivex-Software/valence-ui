@@ -2,9 +2,9 @@
   width: 100%;
   padding: 0.75rem;
   font-size: var(--val-input-font-size, var(--_font-size, 1rem));
-  color: var(--val-text-color, #111827);
-  background-color: var(--val-bg-color, #ffffff);
-  border: 1px solid var(--val-border-color, #d1d5db);
+  color: var(--val-textarea-color, var(--val-text-color, #111827));
+  background-color: var(--val-textarea-bg, var(--val-bg-color, #ffffff));
+  border: 1px solid var(--val-textarea-border-color, var(--val-border-color, #d1d5db));
   border-radius: 0.375rem;
   transition: all 0.2s ease-in-out;
   outline: none;
@@ -13,21 +13,21 @@
   min-height: 5rem;
 
   &::placeholder {
-    color: var(--val-placeholder-color, #9ca3af);
+    color: var(--val-textarea-placeholder-color, var(--val-placeholder-color, #9ca3af));
   }
 
   &:hover:not(:disabled) {
-    border-color: var(--val-primary-color, #3b82f6);
+    border-color: var(--val-textarea-hover-border-color, var(--val-primary-color, #3b82f6));
   }
 
   &:focus:not(:disabled) {
-    border-color: var(--val-primary-color, #3b82f6);
+    border-color: var(--val-textarea-focus-border-color, var(--val-primary-color, #3b82f6));
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
   }
 
   &:disabled {
-    background-color: var(--val-disabled-bg, #f3f4f6);
-    color: var(--val-disabled-text, #9ca3af);
+    background-color: var(--val-textarea-disabled-bg, var(--val-disabled-bg, #f3f4f6));
+    color: var(--val-textarea-disabled-color, var(--val-disabled-text, #9ca3af));
     cursor: not-allowed;
   }
 }

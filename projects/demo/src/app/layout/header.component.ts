@@ -20,7 +20,7 @@ import { ButtonComponent } from 'valence-ui';
           <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
           <a routerLink="/components" routerLinkActive="active">Components</a>
           <a routerLink="/utilities" routerLinkActive="active">CSS Utilities</a>
-          <a href="https://github.com" target="_blank">Docs</a>
+          <a href="https://github.com/Altivex-Software/valence-ui#readme" target="_blank" rel="noopener">Docs</a>
         </nav>
 
         <div class="header-actions">
@@ -34,7 +34,7 @@ import { ButtonComponent } from 'valence-ui';
   styles: [`
     .main-header {
       height: 64px;
-      border-bottom: 1px solid #f1f5f9;
+      border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
       background: rgba(255, 255, 255, 0.8);
       backdrop-filter: blur(8px);
       position: sticky;
@@ -71,7 +71,7 @@ import { ButtonComponent } from 'valence-ui';
     .logo-text {
       font-size: 1.25rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
     }
     .main-nav {
       display: flex;
@@ -79,7 +79,7 @@ import { ButtonComponent } from 'valence-ui';
     }
     .main-nav a {
       text-decoration: none;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       font-weight: 500;
       font-size: 0.9375rem;
       transition: color 0.3s;

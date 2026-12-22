@@ -13,7 +13,7 @@
   border: none;
   padding: 0;
   cursor: pointer;
-  color: #d1d5db; /* Default gray */
+  color: var(--val-rating-star-color, #d1d5db); /* Default gray */
   transition: all 0.1s ease-in-out;
   display: flex;
 
@@ -22,7 +22,7 @@
   }
 
   &--active {
-    color: #f59e0b; /* Amber 500 */
+    color: var(--val-rating-star-active-color, #f59e0b); /* Amber 500 */
   }
 
   svg {

@@ -16,7 +16,7 @@
     display: flex;
     align-items: center;
     gap: map.get(t.$spacings, '2');
-    color: var(--val-muted, #6c757d);
+    color: var(--val-breadcrumb-item-color, var(--val-muted, #6c757d));
 
     &--disabled {
       opacity: 0.5;
@@ -28,12 +28,12 @@
     display: flex;
     align-items: center;
     gap: map.get(t.$spacings, '1');
-    color: var(--val-primary, #0d6efd);
+    color: var(--val-breadcrumb-link-color, var(--val-primary, #0d6efd));
     text-decoration: none;
     transition: color 0.15s ease-in-out;
 
     &:hover {
-      color: color-mix(in srgb, var(--val-primary, #0d6efd), black 20%);
+      color: var(--val-breadcrumb-link-hover-color, color-mix(in srgb, var(--val-primary, #0d6efd), black 20%));
       text-decoration: underline;
     }
   }
@@ -42,11 +42,11 @@
     display: flex;
     align-items: center;
     gap: map.get(t.$spacings, '1');
-    color: var(--val-text, #212529);
+    color: var(--val-breadcrumb-text-color, var(--val-text, #212529));
     font-weight: map.get(t.$font-weights, 'medium');
 
     &[aria-current="page"] {
-      color: var(--val-text-muted, #6c757d);
+      color: var(--val-breadcrumb-text-current-color, var(--val-text-muted, #6c757d));
       font-weight: map.get(t.$font-weights, 'normal');
     }
   }
@@ -58,7 +58,7 @@
   .val-breadcrumb-separator {
     display: flex;
     align-items: center;
-    color: var(--val-muted, #6c757d);
+    color: var(--val-breadcrumb-separator-color, var(--val-muted, #6c757d));
     user-select: none;
     padding: 0 map.get(t.$spacings, '1');
   }

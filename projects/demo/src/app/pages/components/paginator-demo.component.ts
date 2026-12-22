@@ -27,7 +27,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [totalRecords]="totalRecords()" 
             (onPageChange)="onPageChange($event)">
           </val-paginator>
-          <div style="margin-top: 1rem; font-size: 0.875rem; color: #64748b; background: #ffffff; padding: 8px 12px; border-radius: 6px; border: 1px solid #e2e8f0; width: fit-content;">
+          <div style="margin-top: 1rem; font-size: 0.875rem; color: var(--val-text-muted, #64748b); background: var(--val-surface-card, #ffffff); padding: 8px 12px; border-radius: 6px; border: 1px solid var(--val-surface-border, #e2e8f0); width: fit-content;">
             <strong>Estado actual:</strong> Página {{ (pageState()?.page ?? 0) + 1 }} &mdash; Primer índice: {{ pageState()?.first ?? 0 }} ({{ totalRecords() }} registros)
           </div>
         </div>

@@ -187,7 +187,7 @@ import { ValIconName } from '../icon/icon.types';
       display: inline-block;
       overflow: hidden;
       border-radius: var(--val-border-radius, 8px);
-      background-color: var(--val-surface-ground, #f1f5f9);
+      background-color: var(--val-image-bg, var(--val-surface-ground, #f1f5f9));
       transition: all 0.2s ease-in-out;
     }
 
@@ -210,9 +210,9 @@ import { ValIconName } from '../icon/icon.types';
       inset: 0;
       background: linear-gradient(
         90deg,
-        rgba(226, 232, 240, 0.4) 0%,
-        rgba(241, 245, 249, 0.8) 50%,
-        rgba(226, 232, 240, 0.4) 100%
+        var(--val-image-skeleton-color, rgba(226, 232, 240, 0.4)) 0%,
+        var(--val-image-skeleton-highlight, rgba(241, 245, 249, 0.8)) 50%,
+        var(--val-image-skeleton-color, rgba(226, 232, 240, 0.4)) 100%
       );
       background-size: 200% 100%;
       animation: valSkeletonWave 1.5s infinite linear;
@@ -231,7 +231,7 @@ import { ValIconName } from '../icon/icon.types';
       justify-content: center;
       padding: 1.5rem;
       gap: 0.5rem;
-      color: var(--val-text-muted, #94a3b8);
+      color: var(--val-image-error-fallback-color, var(--val-text-muted, #94a3b8));
       min-height: 120px;
     }
 
@@ -247,9 +247,9 @@ import { ValIconName } from '../icon/icon.types';
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(15, 23, 42, 0.4);
+      background: var(--val-image-preview-mask-bg, rgba(15, 23, 42, 0.4));
       backdrop-filter: blur(2px);
-      color: #ffffff;
+      color: var(--val-image-preview-mask-color, #ffffff);
       opacity: 0;
       transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
       cursor: pointer;
@@ -268,13 +268,13 @@ import { ValIconName } from '../icon/icon.types';
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.25);
+      background: var(--val-image-preview-indicator-bg, rgba(255, 255, 255, 0.25));
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.4);
+      border: 1px solid var(--val-image-preview-indicator-border-color, rgba(255, 255, 255, 0.4));
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #ffffff;
+      color: var(--val-image-preview-indicator-color, #ffffff);
       transform: scale(0.7);
       transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -289,7 +289,7 @@ import { ValIconName } from '../icon/icon.types';
       position: fixed;
       inset: 0;
       z-index: 12000;
-      background: rgba(15, 23, 42, 0.88);
+      background: var(--val-image-lightbox-mask-bg, rgba(15, 23, 42, 0.88));
       backdrop-filter: blur(10px);
       display: flex;
       align-items: center;
@@ -304,21 +304,21 @@ import { ValIconName } from '../icon/icon.types';
       display: flex;
       align-items: center;
       gap: 6px;
-      background: rgba(30, 41, 59, 0.85);
+      background: var(--val-image-lightbox-toolbar-bg, rgba(30, 41, 59, 0.85));
       backdrop-filter: blur(12px);
       padding: 6px 12px;
       border-radius: 9999px;
       z-index: 12010;
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid var(--val-image-lightbox-toolbar-border-color, rgba(255, 255, 255, 0.15));
       box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
     }
 
     .val-image-zoom-pill {
       font-size: 0.75rem;
       font-weight: 600;
-      color: #94a3b8;
+      color: var(--val-image-zoom-pill-color, #94a3b8);
       padding: 0 8px;
-      border-right: 1px solid rgba(255, 255, 255, 0.15);
+      border-right: 1px solid var(--val-image-zoom-pill-border-color, rgba(255, 255, 255, 0.15));
       margin-right: 2px;
       user-select: none;
     }
@@ -331,21 +331,21 @@ import { ValIconName } from '../icon/icon.types';
       height: 36px;
       background: transparent;
       border: none;
-      color: #cbd5e1;
+      color: var(--val-image-action-btn-color, #cbd5e1);
       cursor: pointer;
       border-radius: 50%;
       text-decoration: none;
       transition: all 0.15s ease-in-out;
 
       &:hover:not(:disabled) {
-        background: rgba(255, 255, 255, 0.15);
-        color: #ffffff;
+        background: var(--val-image-action-btn-hover-bg, rgba(255, 255, 255, 0.15));
+        color: var(--val-image-action-btn-hover-color, #ffffff);
         transform: scale(1.08);
       }
 
       &.active {
-        background: var(--val-primary, #3b82f6);
-        color: #ffffff;
+        background: var(--val-image-action-btn-active-bg, var(--val-primary, #3b82f6));
+        color: var(--val-image-action-btn-active-color, #ffffff);
       }
 
       &:disabled {
@@ -355,8 +355,8 @@ import { ValIconName } from '../icon/icon.types';
     }
 
     .val-image-action-close:hover {
-      background: rgba(239, 68, 68, 0.9) !important;
-      color: #ffffff !important;
+      background: var(--val-image-action-close-hover-bg, rgba(239, 68, 68, 0.9)) !important;
+      color: var(--val-image-action-close-hover-color, #ffffff) !important;
     }
 
     .val-image-preview-viewport {

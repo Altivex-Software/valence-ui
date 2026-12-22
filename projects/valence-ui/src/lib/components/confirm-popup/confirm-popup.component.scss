@@ -3,8 +3,8 @@
 }
 
 .val-confirm-popup-panel {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
+  background: var(--val-confirm-popup-bg, #ffffff);
+  border: 1px solid var(--val-confirm-popup-border-color, #e2e8f0);
   border-radius: 8px;
   padding: 1rem;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
@@ -26,7 +26,7 @@
 
 .val-confirm-popup-message {
   font-size: 0.875rem;
-  color: #334155;
+  color: var(--val-confirm-popup-color, #334155);
   font-weight: 500;
 }
 

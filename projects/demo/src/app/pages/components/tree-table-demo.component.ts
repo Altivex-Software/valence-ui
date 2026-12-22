@@ -30,7 +30,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             (nodeSelect)="onSelect($event)">
           </val-tree-table>
 
-          <div style="margin-top: 1rem; font-size: 0.875rem; color: #475569;">
+          <div style="margin-top: 1rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             <strong>Nodo Seleccionado:</strong> {{ selectedNode?.data?.name || 'Ninguno' }} (Tipo: {{ selectedNode?.data?.type || 'N/A' }})
           </div>
         </div>

@@ -29,11 +29,11 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         <val-accordion>
           <val-accordion-item id="item1">
             <ng-template valAccordionHeader>Sección 1: Información General</ng-template>
-            <p style="margin: 0; color: #475569;">Contenido detallado de la primera sección con información relevante.</p>
+            <p style="margin: 0; color: var(--val-text-color, #475569);">Contenido detallado de la primera sección con información relevante.</p>
           </val-accordion-item>
           <val-accordion-item id="item2">
             <ng-template valAccordionHeader>Sección 2: Ajustes de Cuenta</ng-template>
-            <p style="margin: 0; color: #475569;">Configuraciones y opciones del perfil de usuario.</p>
+            <p style="margin: 0; color: var(--val-text-color, #475569);">Configuraciones y opciones del perfil de usuario.</p>
           </val-accordion-item>
         </val-accordion>
       </app-doc-code>
@@ -47,11 +47,11 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         <val-accordion [multi]="true">
           <val-accordion-item id="m1">
             <ng-template valAccordionHeader>Panel A: Notificaciones</ng-template>
-            <p style="margin: 0; color: #475569;">Configuración de alertas de correo y notificaciones push.</p>
+            <p style="margin: 0; color: var(--val-text-color, #475569);">Configuración de alertas de correo y notificaciones push.</p>
           </val-accordion-item>
           <val-accordion-item id="m2">
             <ng-template valAccordionHeader>Panel B: Seguridad y Accesos</ng-template>
-            <p style="margin: 0; color: #475569;">Autenticación en dos pasos y claves de seguridad.</p>
+            <p style="margin: 0; color: var(--val-text-color, #475569);">Autenticación en dos pasos y claves de seguridad.</p>
           </val-accordion-item>
         </val-accordion>
       </app-doc-code>

@@ -32,7 +32,7 @@
 }
 
 .val-knob-center {
-  fill: white;
+  fill: var(--val-knob-center-fill, white);
   filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
 }
 
@@ -58,13 +58,13 @@
   transform-origin: center;
   font-size: 16px;
   font-weight: 700;
-  fill: var(--val-text-color, #1f2937);
+  fill: var(--val-knob-text-fill, var(--val-text-color, #1f2937));
   font-family: inherit;
 }
 
 .val-knob-label {
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--val-text-muted, #6b7280);
+  color: var(--val-knob-label-color, var(--val-text-muted, #6b7280));
   text-align: center;
 }

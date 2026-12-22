@@ -18,6 +18,56 @@
 
   @include component-colors;
 
+  --val-bg-light: var(--val-readonly-bg);
+  --val-alert-success-bg: color-mix(in srgb, var(--val-success, #28a745) 20%, var(--val-bg-color));
+  --val-alert-success-text: color-mix(in srgb, var(--val-success, #28a745) 45%, white);
+  --val-alert-info-bg: color-mix(in srgb, var(--val-info, #0dcaf0) 20%, var(--val-bg-color));
+  --val-alert-info-text: color-mix(in srgb, var(--val-info, #0dcaf0) 45%, white);
+  --val-alert-warning-bg: color-mix(in srgb, var(--val-warning, #ffc107) 20%, var(--val-bg-color));
+  --val-alert-warning-text: color-mix(in srgb, var(--val-warning, #ffc107) 45%, white);
+  --val-alert-danger-bg: color-mix(in srgb, var(--val-danger, #dc3545) 20%, var(--val-bg-color));
+  --val-alert-danger-text: color-mix(in srgb, var(--val-danger, #dc3545) 45%, white);
+  --val-alert-close-hover-bg: var(--val-disabled-bg);
+
+  --val-skeleton-wave-color: rgba(255, 255, 255, 0.08);
+
+  // Surfaces, borders and text of the form, data and layout components.
+  --val-multi-select-chip-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-multi-select-chip-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-multi-select-item-selected-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-multi-select-item-selected-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-chips-item-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-chips-item-border-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, var(--val-bg-color));
+  --val-select-button-selected-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-tree-table-selected-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-tree-select-selected-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-tree-select-selected-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+
+  // Overlay panels.
+  --val-context-menu-danger-hover-bg: color-mix(in srgb, var(--val-danger, #dc3545) 25%, var(--val-bg-color));
+  --val-context-menu-danger-hover-color: color-mix(in srgb, var(--val-danger, #dc3545) 45%, white);
+
+  --val-image-skeleton-color: rgba(255, 255, 255, 0.04);
+  --val-image-skeleton-highlight: rgba(255, 255, 255, 0.12);
+
+  // Selected and hovered entries of the tree and the menus.
+  --val-tree-node-selected-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-tree-node-selected-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-tree-node-selected-icon-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-panel-menu-item-active-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-panel-menu-item-active-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-panel-menu-item-active-icon-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-panel-menu-item-hover-bg: var(--val-disabled-bg);
+  --val-panel-menu-item-hover-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-panel-menu-header-hover-bg: var(--val-disabled-bg);
+  --val-panel-menu-header-hover-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-mega-menu-item-hover-bg: var(--val-disabled-bg);
+  --val-mega-menu-item-hover-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-mega-menu-sublink-hover-bg: var(--val-disabled-bg);
+  --val-mega-menu-sublink-hover-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-panel-menu-item-hover-icon-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-mega-menu-item-hover-icon-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+
   // A faded primary label almost disappears on a dark surface.
   --val-tabs-inactive-opacity: 0.85;
 

@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="switchTs">
         <div style="display: flex; align-items: center; gap: 1rem;">
           <val-input-switch [(ngModel)]="checked"></val-input-switch>
-          <span style="font-size: 0.875rem; font-weight: 500; color: #334155;">{{ checked ? 'Activado' : 'Desactivado' }}</span>
+          <span style="font-size: 0.875rem; font-weight: 500; color: var(--val-text-color, #334155);">{{ checked ? 'Activado' : 'Desactivado' }}</span>
         </div>
       </app-doc-code>
 

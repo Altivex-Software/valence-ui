@@ -32,7 +32,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
               [(value)]="phone" 
               placeholder="(999) 999-9999">
             </val-input-mask>
-            <small class="val-text-surface-500 val-mt-1" style="color: #64748b; font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ phone || 'Vacío' }}</small>
+            <small class="val-text-surface-500 val-mt-1" style="color: var(--val-text-muted, #64748b); font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ phone || 'Vacío' }}</small>
           </div>
 
           <!-- Fecha -->
@@ -44,7 +44,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
               placeholder="dd/mm/yyyy"
               slotChar="*">
             </val-input-mask>
-            <small class="val-text-surface-500 val-mt-1" style="color: #64748b; font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ date || 'Vacío' }}</small>
+            <small class="val-text-surface-500 val-mt-1" style="color: var(--val-text-muted, #64748b); font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ date || 'Vacío' }}</small>
           </div>
 
           <!-- Matrícula -->
@@ -55,7 +55,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
               [(value)]="plate" 
               placeholder="a-9999-aa">
             </val-input-mask>
-            <small class="val-text-surface-500 val-mt-1" style="color: #64748b; font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ plate || 'Vacío' }}</small>
+            <small class="val-text-surface-500 val-mt-1" style="color: var(--val-text-muted, #64748b); font-size: 0.75rem; margin-top: 4px;">Valor raw: {{ plate || 'Vacío' }}</small>
           </div>
 
         </div>

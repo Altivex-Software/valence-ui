@@ -46,7 +46,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           </val-tree-select>
         </div>
 
-        <div style="font-size: 0.875rem; color: #475569; margin-bottom: 1.5rem;">
+        <div style="font-size: 0.875rem; color: var(--val-text-color, #475569); margin-bottom: 1.5rem;">
           <strong>Nodo seleccionado:</strong> <code>{{ selectedCategory || 'Ninguno' }}</code>
         </div>
 
@@ -62,17 +62,17 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
         <h2>2. Splitter (Paneles Redimensionables)</h2>
         <p>Arrastra la barra divisoria central para redimensionar los paneles izquierdo y derecho en tiempo real.</p>
 
-        <div style="height: 250px; margin-bottom: 1.5rem; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden;">
+        <div style="height: 250px; margin-bottom: 1.5rem; border: 1px solid var(--val-surface-border, #e2e8f0); border-radius: 8px; overflow: hidden;">
           <val-splitter [initialSize]="40">
-            <div valPanel1 style="padding: 1rem; background: #f8fafc; height: 100%;">
+            <div valPanel1 style="padding: 1rem; background: var(--val-surface-ground, #f8fafc); height: 100%;">
               <h3 style="margin-top: 0; font-size: 1rem;">Panel Izquierdo</h3>
-              <p style="font-size: 0.875rem; color: #64748b;">
+              <p style="font-size: 0.875rem; color: var(--val-text-muted, #64748b);">
                 Área de navegación, estructura de carpetas o lista maestra.
               </p>
             </div>
             <div valPanel2 style="padding: 1rem; height: 100%;">
               <h3 style="margin-top: 0; font-size: 1rem;">Panel Derecho</h3>
-              <p style="font-size: 0.875rem; color: #64748b;">
+              <p style="font-size: 0.875rem; color: var(--val-text-muted, #64748b);">
                 Área de inspección de detalles, editor o previsualización.
               </p>
             </div>

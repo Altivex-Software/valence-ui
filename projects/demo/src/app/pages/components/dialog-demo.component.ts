@@ -24,25 +24,25 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
   imports: [CommonModule, FormsModule, ButtonComponent, InputComponent],
   template: `
     <div style="display: flex; flex-direction: column; gap: 1rem;">
-      <p style="font-size: 0.875rem; color: #64748b; margin: 0;">
+      <p style="font-size: 0.875rem; color: var(--val-text-muted, #64748b); margin: 0;">
         Este componente fue montado 100% dinámicamente desde TypeScript pasando datos mediante inyección de dependencias.
       </p>
 
       <div>
-        <label style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem; color: #1e293b;">
+        <label style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--val-text-color, #1e293b);">
           Nombre Completo
         </label>
         <val-input [(ngModel)]="name" placeholder="Ej: Sebastian Gomez"></val-input>
       </div>
 
       <div>
-        <label style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem; color: #1e293b;">
+        <label style="display: block; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--val-text-color, #1e293b);">
           Cargo / Rol
         </label>
         <val-input [(ngModel)]="role" placeholder="Ej: Lead Software Architect"></val-input>
       </div>
 
-      <div style="display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; border-top: 1px solid #f1f5f9; padding-top: 1rem;">
+      <div style="display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 1rem; border-top: 1px solid var(--val-surface-border, #f1f5f9); padding-top: 1rem;">
         <val-button label="Cancelar" severity="secondary" (onClick)="cancel()"></val-button>
         <val-button label="Guardar y Retornar" severity="primary" (onClick)="save()"></val-button>
       </div>

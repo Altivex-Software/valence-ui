@@ -20,9 +20,9 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         [html]="basicHtml"
         [ts]="dividerTs">
         <div>
-          <p style="margin: 0; color: #475569;">Bloque de contenido superior</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Bloque de contenido superior</p>
           <val-divider></val-divider>
-          <p style="margin: 0; color: #475569;">Bloque de contenido inferior</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Bloque de contenido inferior</p>
         </div>
       </app-doc-code>
 
@@ -33,9 +33,9 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         [html]="labelHtml"
         [ts]="dividerTs">
         <div>
-          <p style="margin: 0; color: #475569;">Inicio de sesión con credenciales</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Inicio de sesión con credenciales</p>
           <val-divider label="O CONTINÚA CON" labelPosition="center"></val-divider>
-          <p style="margin: 0; color: #475569;">Inicio de sesión con redes sociales</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Inicio de sesión con redes sociales</p>
         </div>
       </app-doc-code>
 

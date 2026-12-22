@@ -35,7 +35,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         <div class="demo-row">
           <val-card style="width: 350px">
             <h3 style="margin-top: 0; font-size: 1.125rem;">Título de la Tarjeta</h3>
-            <p style="color: #64748b; margin-bottom: 1.25rem; font-size: 0.875rem; line-height: 1.5;">
+            <p style="color: var(--val-text-muted, #64748b); margin-bottom: 1.25rem; font-size: 0.875rem; line-height: 1.5;">
               Este es el contenido de una tarjeta básica. Puedes colocar cualquier componente o estructura HTML adentro.
             </p>
             <val-button size="sm" label="Acción"></val-button>
@@ -52,12 +52,12 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         <div class="demo-row">
           <val-card [hoverable]="true" [liftOnHover]="true" style="width: 300px">
             <h3 style="margin-top: 0; font-size: 1.125rem;">Tarjeta Interactiva</h3>
-            <p style="color: #64748b; font-size: 0.875rem;">Pasa el cursor por encima para ver la animación de elevación.</p>
+            <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Pasa el cursor por encima para ver la animación de elevación.</p>
           </val-card>
           
           <val-card boxShadow="lg" style="width: 300px">
             <h3 style="margin-top: 0; font-size: 1.125rem;">Sombra Elevada</h3>
-            <p style="color: #64748b; font-size: 0.875rem;">Esta tarjeta cuenta con mayor profundidad visual con sombra de nivel lg.</p>
+            <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Esta tarjeta cuenta con mayor profundidad visual con sombra de nivel lg.</p>
           </val-card>
         </div>
       </app-doc-code>
@@ -72,13 +72,13 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
           <val-card [(flipped)]="isFlipped" style="width: 320px; height: 190px">
             <div>
               <h3 style="margin-top: 0; font-size: 1.125rem;">Frente</h3>
-              <p style="color: #64748b; margin-bottom: 1rem; font-size: 0.875rem;">Haz clic para ver el reverso de la tarjeta.</p>
+              <p style="color: var(--val-text-muted, #64748b); margin-bottom: 1rem; font-size: 0.875rem;">Haz clic para ver el reverso de la tarjeta.</p>
               <val-button size="sm" label="Girar" icon="refresh-cw" (onClick)="isFlipped = !isFlipped"></val-button>
             </div>
-            <div valCardBack style="padding: 1.5rem; background: #ffffff; height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+            <div valCardBack style="padding: 1.5rem; background: var(--val-surface-card, #ffffff); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
               <div>
-                <h3 style="margin-top: 0; font-size: 1.125rem; color: #1e293b;">Reverso</h3>
-                <p style="color: #64748b; font-size: 0.875rem;">Contenido posterior con soporte 3D.</p>
+                <h3 style="margin-top: 0; font-size: 1.125rem; color: var(--val-text-color, #1e293b);">Reverso</h3>
+                <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">Contenido posterior con soporte 3D.</p>
               </div>
               <div>
                 <val-button size="sm" severity="secondary" label="Volver al Frente" (onClick)="isFlipped = !isFlipped"></val-button>

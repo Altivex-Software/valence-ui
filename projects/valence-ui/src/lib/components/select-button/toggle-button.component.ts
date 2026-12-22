@@ -44,9 +44,9 @@ import { ValIconName } from '../icon/icon.types';
       padding: 8px 16px;
       font-size: 0.875rem;
       font-weight: 500;
-      color: var(--text-primary, #1e293b);
-      background: var(--bg-surface, #ffffff);
-      border: 1px solid var(--border-color, #cbd5e1);
+      color: var(--val-toggle-button-color, var(--text-primary, #1e293b));
+      background: var(--val-toggle-button-bg, var(--bg-surface, #ffffff));
+      border: 1px solid var(--val-toggle-button-border-color, var(--border-color, #cbd5e1));
       border-radius: var(--radius-md, 8px);
       cursor: pointer;
       transition: all 0.2s ease-in-out;
@@ -55,7 +55,7 @@ import { ValIconName } from '../icon/icon.types';
     }
 
     .val-toggle-button:hover:not(.val-toggle-button-disabled):not(.val-toggle-button-checked) {
-      background: var(--bg-surface-subtle, #f8fafc);
+      background: var(--val-toggle-button-hover-bg, var(--bg-surface-subtle, #f8fafc));
       border-color: var(--primary-300, #a5b4fc);
     }
 

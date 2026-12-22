@@ -26,7 +26,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [(value)]="selectedCity" 
             placeholder="Selecciona una ciudad">
           </val-dropdown>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Ciudad seleccionada: <b>{{ selectedCity || 'Ninguna' }}</b>
           </p>
         </div>
@@ -45,7 +45,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [filter]="true"
             placeholder="Busca una ciudad">
           </val-dropdown>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Ciudad filtrada: <b>{{ filteredCity || 'Ninguna' }}</b>
           </p>
         </div>
@@ -59,15 +59,15 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="basicTs">
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem;">
           <div>
-            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: #64748b;">Default</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--val-text-muted, #64748b);">Default</span>
             <val-dropdown [options]="cities" placeholder="Default"></val-dropdown>
           </div>
           <div>
-            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: #64748b;">Filled</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--val-text-muted, #64748b);">Filled</span>
             <val-dropdown [options]="cities" variant="filled" placeholder="Filled variant"></val-dropdown>
           </div>
           <div>
-            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: #64748b;">Fieldset</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--val-text-muted, #64748b);">Fieldset</span>
             <val-dropdown [options]="cities" variant="fieldset" label="Ciudad" placeholder="Fieldset variant"></val-dropdown>
           </div>
         </div>

@@ -306,18 +306,18 @@ interface AnimationItem {
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
     .val-demo-box {
       padding: 1.5rem;
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       border: 1px dashed #cbd5e1;
       border-radius: 8px;
     }
@@ -328,23 +328,23 @@ interface AnimationItem {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background: #fff;
+      background: var(--val-surface-card, #fff);
     }
 
     /* ==========================================
        PLAYGROUND STYLES
        ========================================== */
     .val-playground-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 12px;
       overflow: hidden;
       box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     }
     .val-playground-header {
       padding: 1.25rem 1.5rem;
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
+      background: var(--val-surface-ground, #f8fafc);
+      border-bottom: 1px solid var(--val-surface-border, #e2e8f0);
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -362,12 +362,12 @@ interface AnimationItem {
     .val-playground-title {
       font-size: 1.125rem;
       font-weight: 700;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0;
     }
     .val-playground-desc {
       font-size: 0.8125rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       margin: 0;
     }
 
@@ -384,11 +384,11 @@ interface AnimationItem {
 
     .val-controls-panel {
       padding: 1.5rem;
-      border-right: 1px solid #e2e8f0;
+      border-right: 1px solid var(--val-surface-border, #e2e8f0);
       display: flex;
       flex-direction: column;
       gap: 1.25rem;
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
     }
     .val-control-group {
       display: flex;
@@ -405,7 +405,7 @@ interface AnimationItem {
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: #475569;
+      color: var(--val-text-color, #475569);
     }
     .val-category-chips {
       display: flex;
@@ -415,7 +415,7 @@ interface AnimationItem {
 
     .val-stage-panel {
       padding: 1.5rem;
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -427,7 +427,7 @@ interface AnimationItem {
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       border: 1px dashed #cbd5e1;
       border-radius: 8px;
       padding: 2rem;
@@ -494,8 +494,8 @@ interface AnimationItem {
       width: 100%;
     }
     .val-anim-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 8px;
       padding: 1.25rem 1rem;
       display: flex;
@@ -535,7 +535,7 @@ interface AnimationItem {
     }
     .val-anim-desc {
       font-size: 0.75rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
     }
 
     /* Skeleton preview */

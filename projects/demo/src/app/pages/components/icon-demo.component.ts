@@ -66,7 +66,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
               <val-icon name="sliders" size="md" color="primary"></val-icon>
               Playground Interactivo
             </h3>
-            <p style="color: #64748b; font-size: 0.875rem; margin: 0 0 1.5rem 0;">
+            <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem; margin: 0 0 1.5rem 0;">
               Prueba en vivo cómo cambia el icono con diferentes tamaños, colores, grosor y animación usando componentes nativos de Valence UI.
             </p>
           </div>
@@ -224,34 +224,34 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         [html]="variantsHtml"
         [ts]="sampleTs">
         <div class="val-flex val-align-items-center val-gap-4 val-flex-wrap">
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="heart" size="xl" color="danger"></val-icon><val-icon name="heart" variant="fill" size="xl" color="danger"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">heart (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">heart (outline / fill)</span>
           </div>
 
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="star" size="xl" color="warning"></val-icon><val-icon name="star-fill" size="xl" color="warning"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">star (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">star (outline / fill)</span>
           </div>
 
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="bookmark" size="xl" color="primary"></val-icon><val-icon name="bookmark" [fill]="true" size="xl" color="primary"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">bookmark (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">bookmark (outline / fill)</span>
           </div>
 
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="bell" size="xl" color="#8b5cf6"></val-icon><val-icon name="bell-fill" size="xl" color="#8b5cf6"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">bell (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">bell (outline / fill)</span>
           </div>
 
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="folder" size="xl" color="warning"></val-icon><val-icon name="folder-fill" size="xl" color="warning"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">folder (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">folder (outline / fill)</span>
           </div>
 
-          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: #f8fafc; padding: 12px 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+          <div class="val-flex val-flex-column val-align-items-center val-gap-2" style="background: var(--val-surface-ground, #f8fafc); padding: 12px 16px; border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0);">
             <div class="val-flex val-gap-3"><val-icon name="shield" size="xl" color="success"></val-icon><val-icon name="shield-fill" size="xl" color="success"></val-icon></div>
-            <span style="font-size: 0.75rem; color: #64748b;">shield (outline / fill)</span>
+            <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">shield (outline / fill)</span>
           </div>
         </div>
       </app-doc-code>
@@ -374,8 +374,8 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       text-transform: uppercase;
     }
     .val-badge-ver {
-      background: #f1f5f9;
-      color: #64748b;
+      background: var(--val-surface-ground, #f1f5f9);
+      color: var(--val-text-muted, #64748b);
       font-size: 0.75rem;
       font-weight: 600;
       padding: 3px 8px;
@@ -384,20 +384,20 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-page-title {
       font-size: 2.25rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.75rem 0;
     }
     .val-page-subtitle {
       font-size: 1.0625rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       line-height: 1.6;
       margin: 0;
     }
 
     /* PLAYGROUND */
     .val-playground-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 12px;
       padding: 1.5rem;
       margin-bottom: 2.5rem;
@@ -406,12 +406,12 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-playground-header h3 {
       font-size: 1.25rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
       margin: 0 0 0.25rem 0;
     }
     .val-playground-header p {
       font-size: 0.875rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       margin: 0 0 1.25rem 0;
     }
     .val-playground-body {
@@ -426,7 +426,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       }
     }
     .val-preview-stage {
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       border: 1px dashed #cbd5e1;
       border-radius: 10px;
       padding: 2.5rem 1.5rem;
@@ -439,7 +439,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     }
     .val-preview-icon-wrapper {
       padding: 1rem;
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       border-radius: 12px;
       box-shadow: 0 4px 12px rgba(0,0,0,0.06);
       display: flex;
@@ -473,14 +473,14 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-control-label {
       font-size: 0.8125rem;
       font-weight: 600;
-      color: #334155;
+      color: var(--val-text-color, #334155);
     }
     .val-select {
       padding: 0.5rem 0.75rem;
       border: 1px solid #cbd5e1;
       border-radius: 6px;
       font-size: 0.8125rem;
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       outline: none;
     }
     .val-btn-group {
@@ -491,11 +491,11 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-option-btn {
       padding: 4px 10px;
       border: 1px solid #cbd5e1;
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       border-radius: 6px;
       font-size: 0.75rem;
       font-weight: 600;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       cursor: pointer;
       transition: all 0.15s;
     }
@@ -541,22 +541,22 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       align-items: center;
       gap: 0.5rem;
       padding: 1rem;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 8px;
       min-width: 90px;
       color: var(--val-primary, #0066ff);
     }
     .val-size-card span {
       font-size: 0.75rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       font-weight: 600;
     }
 
     /* CATALOG */
     .val-catalog-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 12px;
       padding: 2rem;
       margin: 3rem 0;
@@ -573,12 +573,12 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-catalog-title {
       font-size: 1.5rem;
       font-weight: 700;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.25rem 0;
     }
     .val-catalog-desc {
       font-size: 0.875rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       margin: 0;
     }
     .val-search-container {
@@ -624,14 +624,14 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       gap: 0.5rem;
       margin-bottom: 1.5rem;
       padding-bottom: 1rem;
-      border-bottom: 1px solid #f1f5f9;
+      border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
     }
     .val-category-pill {
       padding: 5px 12px;
       border-radius: 6px;
-      border: 1px solid #e2e8f0;
-      background: #f8fafc;
-      color: #475569;
+      border: 1px solid var(--val-surface-border, #e2e8f0);
+      background: var(--val-surface-ground, #f8fafc);
+      color: var(--val-text-color, #475569);
       font-size: 0.8125rem;
       font-weight: 500;
       cursor: pointer;
@@ -668,8 +668,8 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       gap: 0.75rem;
     }
     .val-icon-card {
-      background: #ffffff;
-      border: 1px solid #f1f5f9;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #f1f5f9);
       border-radius: 8px;
       padding: 1.25rem 0.5rem 0.75rem 0.5rem;
       display: flex;
@@ -693,7 +693,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       border-color: #10b981 !important;
     }
     .val-card-icon-slot {
-      color: #334155;
+      color: var(--val-text-color, #334155);
       margin-bottom: 0.75rem;
       transition: color 0.15s;
     }
@@ -703,7 +703,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
     .val-card-icon-name {
       font-size: 0.75rem;
       font-weight: 500;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       text-align: center;
       word-break: break-word;
       padding: 0 4px;
@@ -724,7 +724,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
       grid-column: 1 / -1;
       padding: 3rem 1rem;
       text-align: center;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
     }
     .val-no-icons-icon {
       font-size: 2.5rem;

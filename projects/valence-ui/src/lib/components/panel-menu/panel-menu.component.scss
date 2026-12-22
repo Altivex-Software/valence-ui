@@ -8,15 +8,15 @@
 }
 
 .val-panelmenu-panel {
-  border: 1px solid var(--val-border-color, rgba(226, 232, 240, 0.8));
+  border: 1px solid var(--val-panel-menu-panel-border-color, var(--val-border-color, rgba(226, 232, 240, 0.8)));
   border-radius: var(--val-border-radius-lg, 0.75rem);
-  background: var(--val-surface-card, #ffffff);
+  background: var(--val-panel-menu-panel-bg, var(--val-surface-card, #ffffff));
   overflow: hidden;
   transition: all 0.2s ease;
 
   &.val-panelmenu-panel-expanded {
     box-shadow: var(--val-shadow-sm, 0 1px 3px rgba(0, 0, 0, 0.05));
-    border-color: var(--val-primary-border, rgba(99, 102, 241, 0.3));
+    border-color: var(--val-panel-menu-panel-expanded-border-color, var(--val-primary-border, rgba(99, 102, 241, 0.3)));
   }
 }
 
@@ -29,8 +29,8 @@
   display: flex;
   align-items: center;
   padding: 0.75rem 1rem;
-  color: var(--val-text-primary, #0f172a);
-  background: var(--val-surface-card, #ffffff);
+  color: var(--val-panel-menu-header-color, var(--val-text-primary, #0f172a));
+  background: var(--val-panel-menu-header-bg, var(--val-surface-card, #ffffff));
   text-decoration: none;
   cursor: pointer;
   user-select: none;
@@ -40,8 +40,8 @@
   transition: background-color 0.15s ease, color 0.15s ease;
 
   &:hover:not(.val-panelmenu-disabled) {
-    background: var(--val-surface-hover, rgba(99, 102, 241, 0.05));
-    color: var(--val-primary, #6366f1);
+    background: var(--val-panel-menu-header-hover-bg, var(--val-surface-hover, rgba(99, 102, 241, 0.05)));
+    color: var(--val-panel-menu-header-hover-color, var(--val-primary, #6366f1));
   }
 
   &.val-panelmenu-disabled {
@@ -54,7 +54,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--val-text-secondary, #64748b);
+  color: var(--val-panel-menu-header-icon-color, var(--val-text-secondary, #64748b));
   transition: color 0.15s ease;
 }
 
@@ -66,7 +66,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--val-text-secondary, #64748b);
+  color: var(--val-panel-menu-toggler-color, var(--val-text-secondary, #64748b));
   transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 
   &.val-panelmenu-toggler-expanded {
@@ -75,8 +75,8 @@
 }
 
 .val-panelmenu-content {
-  border-top: 1px solid var(--val-border-color, rgba(226, 232, 240, 0.6));
-  background: var(--val-surface-ground, #f8fafc);
+  border-top: 1px solid var(--val-panel-menu-content-border-color, var(--val-border-color, rgba(226, 232, 240, 0.6)));
+  background: var(--val-panel-menu-content-bg, var(--val-surface-ground, #f8fafc));
   padding: 0.375rem 0.5rem;
 }
 
@@ -103,7 +103,7 @@
   display: flex;
   align-items: center;
   padding: 0.5rem 0.75rem;
-  color: var(--val-text-secondary, #475569);
+  color: var(--val-panel-menu-item-color, var(--val-text-secondary, #475569));
   text-decoration: none;
   border-radius: var(--val-border-radius-md, 0.5rem);
   font-size: 0.875rem;
@@ -114,21 +114,21 @@
   transition: all 0.15s ease;
 
   &:hover:not(.val-panelmenu-disabled) {
-    background: var(--val-surface-hover, rgba(99, 102, 241, 0.08));
-    color: var(--val-primary, #6366f1);
+    background: var(--val-panel-menu-item-hover-bg, var(--val-surface-hover, rgba(99, 102, 241, 0.08)));
+    color: var(--val-panel-menu-item-hover-color, var(--val-primary, #6366f1));
 
     .val-panelmenu-item-icon {
-      color: var(--val-primary, #6366f1);
+      color: var(--val-panel-menu-item-hover-icon-color, var(--val-primary, #6366f1));
     }
   }
 
   &.val-panelmenu-item-active {
-    background: var(--val-primary-light, rgba(99, 102, 241, 0.12));
-    color: var(--val-primary, #6366f1);
+    background: var(--val-panel-menu-item-active-bg, var(--val-primary-light, rgba(99, 102, 241, 0.12)));
+    color: var(--val-panel-menu-item-active-color, var(--val-primary, #6366f1));
     font-weight: 600;
 
     .val-panelmenu-item-icon {
-      color: var(--val-primary, #6366f1);
+      color: var(--val-panel-menu-item-active-icon-color, var(--val-primary, #6366f1));
     }
   }
 
@@ -142,7 +142,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--val-text-tertiary, #94a3b8);
+  color: var(--val-panel-menu-item-icon-color, var(--val-text-tertiary, #94a3b8));
   transition: color 0.15s ease;
 }
 
@@ -155,6 +155,6 @@
 
 .val-panelmenu-separator {
   height: 1px;
-  background: var(--val-border-color, rgba(226, 232, 240, 0.8));
+  background: var(--val-panel-menu-separator-bg, var(--val-border-color, rgba(226, 232, 240, 0.8)));
   margin: 0.375rem 0;
 }

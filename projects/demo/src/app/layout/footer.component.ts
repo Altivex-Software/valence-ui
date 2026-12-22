@@ -22,8 +22,8 @@ import { CommonModule } from '@angular/common';
   styles: [`
     .main-footer {
       padding: 4rem 2rem;
-      border-top: 1px solid #f1f5f9;
-      background-color: #f8fafc;
+      border-top: 1px solid var(--val-surface-border, #f1f5f9);
+      background-color: var(--val-surface-ground, #f8fafc);
       margin-top: 4rem;
     }
     .footer-container {
@@ -39,7 +39,7 @@ import { CommonModule } from '@angular/common';
       gap: 2rem;
     }
     .footer-right a {
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       text-decoration: none;
       transition: color 0.3s;
       

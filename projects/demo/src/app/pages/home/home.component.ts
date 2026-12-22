@@ -76,7 +76,7 @@ import { ButtonComponent, IconComponent } from 'valence-ui';
     }
     .hero-description {
       font-size: 1.25rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       line-height: 1.6;
       margin-bottom: 2rem;
     }
@@ -94,10 +94,10 @@ import { ButtonComponent, IconComponent } from 'valence-ui';
     }
     .feature-card {
       padding: 2.5rem 2rem;
-      background: white;
+      background: var(--val-surface-card, white);
       border-radius: var(--radius-lg, 16px);
       box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
-      border: 1px solid #f1f5f9;
+      border: 1px solid var(--val-surface-border, #f1f5f9);
       transition: all 0.25s ease-in-out;
       display: flex;
       flex-direction: column;
@@ -145,10 +145,10 @@ import { ButtonComponent, IconComponent } from 'valence-ui';
       font-size: 1.25rem;
       margin-bottom: 0.75rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
     }
     .feature-card p {
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       line-height: 1.6;
       margin: 0;
       font-size: 0.9375rem;

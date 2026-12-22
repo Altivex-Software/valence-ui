@@ -65,7 +65,7 @@ import { IconComponent } from '../icon/icon.component';
     .val-dialog-header-icon {
       background: transparent;
       border: none;
-      color: #64748b;
+      color: var(--val-dynamic-dialog-header-icon-color, #64748b);
       cursor: pointer;
       width: 32px;
       height: 32px;
@@ -76,8 +76,8 @@ import { IconComponent } from '../icon/icon.component';
       transition: background 0.2s;
 
       &:hover {
-        background: #f1f5f9;
-        color: #1e293b;
+        background: var(--val-dynamic-dialog-header-icon-hover-bg, #f1f5f9);
+        color: var(--val-dynamic-dialog-header-icon-hover-color, #1e293b);
       }
     }
 
