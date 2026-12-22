@@ -128,7 +128,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
         </div>
 
         <!-- Selection Info Box -->
-        <div style="margin-top: 1rem; padding: 1rem; background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0; font-size: 0.875rem;">
+        <div style="margin-top: 1rem; padding: 1rem; background: var(--val-surface-ground, #f8fafc); border-radius: 8px; border: 1px solid var(--val-surface-border, #e2e8f0); font-size: 0.875rem;">
           <strong>Filas Seleccionadas ({{ selectedCustomers.length }}):</strong>
           <span *ngIf="selectedCustomers.length === 0"> Ninguna</span>
           <ul *ngIf="selectedCustomers.length > 0" style="margin: 0.5rem 0 0 1.25rem; padding: 0;">

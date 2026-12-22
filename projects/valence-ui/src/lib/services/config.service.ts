@@ -34,13 +34,14 @@ export class ValenceConfigService {
     if (typeof document === 'undefined') return;
     
     const root = document.documentElement;
-    root.classList.remove('val-dark', 'val-light');
-    
+    root.classList.remove('val-dark', 'val-light', 'ox-dark', 'ox-light', 'val-theme-dark', 'val-theme-light');
+
     if (theme === 'system') {
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      root.classList.add(prefersDark ? 'val-dark' : 'val-light');
+      const resolved = prefersDark ? 'dark' : 'light';
+      root.classList.add(`val-${resolved}`, `val-theme-${resolved}`);
     } else {
-      root.classList.add(`ox-${theme}`);
+      root.classList.add(`ox-${theme}`, `val-theme-${theme}`);
     }
   }
 }

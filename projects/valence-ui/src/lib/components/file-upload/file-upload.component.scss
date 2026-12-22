@@ -15,14 +15,14 @@
   align-items: center;
   justify-content: center;
   padding: 2rem;
-  border: 2px dashed var(--val-surface-300, #cbd5e1);
+  border: 2px dashed var(--val-file-upload-border-color, var(--val-surface-300, #cbd5e1));
   border-radius: var(--radius-lg, 0.5rem);
-  background-color: var(--val-surface-50, #f8fafc);
+  background-color: var(--val-file-upload-bg, var(--val-surface-50, #f8fafc));
   cursor: pointer;
   transition: all 0.2s ease-in-out;
 
   &:hover {
-    background-color: var(--val-surface-100, #f1f5f9);
+    background-color: var(--val-file-upload-hover-bg, var(--val-surface-100, #f1f5f9));
     border-color: var(--val-primary-400, #60a5fa);
   }
 
@@ -34,7 +34,7 @@
 }
 
 .val-file-upload-icon {
-  color: var(--val-surface-400, #94a3b8);
+  color: var(--val-file-upload-muted-color, var(--val-surface-400, #94a3b8));
   margin-bottom: 0.5rem;
   
   svg {
@@ -45,13 +45,13 @@
 
 .val-file-upload-text {
   font-weight: 500;
-  color: var(--val-surface-700, #334155);
+  color: var(--val-file-upload-color, var(--val-surface-700, #334155));
   font-size: 1rem;
   margin: 0;
 }
 
 .val-file-upload-subtext {
-  color: var(--val-surface-500, #64748b);
+  color: var(--val-file-upload-muted-color, var(--val-surface-500, #64748b));
   font-size: 0.875rem;
   margin: 0.25rem 0 0 0;
 }
@@ -68,8 +68,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.75rem 1rem;
-  background: white;
-  border: 1px solid var(--val-surface-200, #e2e8f0);
+  background: var(--val-file-upload-item-bg, white);
+  border: 1px solid var(--val-file-upload-item-border-color, var(--val-surface-200, #e2e8f0));
   border-radius: var(--radius-md, 0.375rem);
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
 }
@@ -96,7 +96,7 @@
   .val-file-name {
     font-size: 0.875rem;
     font-weight: 500;
-    color: var(--val-surface-900, #0f172a);
+    color: var(--val-file-upload-color, var(--val-surface-900, #0f172a));
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -104,14 +104,14 @@
 
   .val-file-size {
     font-size: 0.75rem;
-    color: var(--val-surface-500, #64748b);
+    color: var(--val-file-upload-muted-color, var(--val-surface-500, #64748b));
   }
 }
 
 .val-file-remove-btn {
   background: transparent;
   border: none;
-  color: var(--val-surface-400, #94a3b8);
+  color: var(--val-file-upload-muted-color, var(--val-surface-400, #94a3b8));
   cursor: pointer;
   padding: 0.25rem;
   border-radius: 9999px;
@@ -121,7 +121,7 @@
   transition: all 0.2s;
 
   &:hover:not(:disabled) {
-    background: var(--val-surface-100, #f1f5f9);
+    background: var(--val-file-upload-button-hover-bg, var(--val-surface-100, #f1f5f9));
     color: var(--val-danger, #ef4444);
   }
 
@@ -137,8 +137,8 @@
     opacity: 0.6;
     cursor: not-allowed;
     &:hover {
-      background-color: var(--val-surface-50, #f8fafc);
-      border-color: var(--val-surface-300, #cbd5e1);
+      background-color: var(--val-file-upload-bg, var(--val-surface-50, #f8fafc));
+      border-color: var(--val-file-upload-border-color, var(--val-surface-300, #cbd5e1));
     }
   }
   

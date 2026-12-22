@@ -58,6 +58,38 @@ Or reference it in your `angular.json`:
 
 ---
 
+### Theming
+
+Override variables in one global stylesheet; unset variables keep the default look.
+
+```css
+html:root {
+  --val-primary: #6d3bff;
+  --val-button-radius: 999px;
+  --val-input-radius: 12px;
+}
+```
+
+For light and dark, load both themes and switch with `ValenceConfigService` (or the class
+`val-theme-light` / `val-theme-dark` on `<html>`):
+
+```json
+"styles": [
+  "node_modules/valence-ui/themes/val/light.scss",
+  "node_modules/valence-ui/themes/val/dark.scss",
+  "src/styles.scss"
+]
+```
+
+```ts
+config.updateConfig({ theme: 'dark' });
+```
+
+The full list of variables is in the
+[repository README](https://github.com/Altivex-Software/valence-ui#theming-buttons-and-inputs).
+
+---
+
 ## ⚡ Quick Start
 
 Import the components you need directly into your standalone component or NgModule:

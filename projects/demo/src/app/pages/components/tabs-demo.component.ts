@@ -21,13 +21,13 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="tabsTs">
         <val-tabs>
           <val-tab label="Perfil" icon="user">
-            <div style="padding: 1rem; color: #334155;">
+            <div style="padding: 1rem; color: var(--val-text-color, #334155);">
               <h3 style="margin-top: 0;">Información de Perfil</h3>
               <p>Contenido relacionado con el perfil y datos del usuario.</p>
             </div>
           </val-tab>
           <val-tab label="Seguridad" icon="lock">
-            <div style="padding: 1rem; color: #334155;">
+            <div style="padding: 1rem; color: var(--val-text-color, #334155);">
               <h3 style="margin-top: 0;">Ajustes de Seguridad</h3>
               <p>Cambio de contraseña y autenticación en dos factores.</p>
             </div>

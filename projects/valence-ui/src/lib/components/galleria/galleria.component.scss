@@ -4,10 +4,10 @@
   position: relative;
   width: 100%;
   box-sizing: border-box;
-  background-color: var(--val-surface-card, #ffffff);
+  background-color: var(--val-galleria-bg, var(--val-surface-card, #ffffff));
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid var(--val-surface-border, #e2e8f0);
+  border: 1px solid var(--val-galleria-border-color, var(--val-surface-border, #e2e8f0));
 
   &.val-galleria-top {
     flex-direction: column-reverse;
@@ -28,7 +28,7 @@
     flex-direction: column;
     width: 100%;
     overflow: hidden;
-    background-color: #0f172a;
+    background-color: var(--val-galleria-item-wrapper-bg, #0f172a);
 
     &:hover {
       .val-galleria-item-nav-onhover {
@@ -76,8 +76,8 @@
     width: 2.75rem;
     height: 2.75rem;
     border-radius: 50%;
-    background-color: rgba(15, 23, 42, 0.6);
-    color: #ffffff;
+    background-color: var(--val-galleria-nav-bg, rgba(15, 23, 42, 0.6));
+    color: var(--val-galleria-nav-color, #ffffff);
     border: none;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -85,7 +85,7 @@
     backdrop-filter: blur(4px);
 
     &:hover:not(:disabled) {
-      background-color: rgba(0, 102, 255, 0.85);
+      background-color: var(--val-galleria-nav-hover-bg, rgba(0, 102, 255, 0.85));
       transform: translateY(-50%) scale(1.1);
     }
 
@@ -115,7 +115,7 @@
     left: 0;
     right: 0;
     background: linear-gradient(180deg, transparent 0%, rgba(15, 23, 42, 0.85) 100%);
-    color: #ffffff;
+    color: var(--val-galleria-caption-color, #ffffff);
     padding: 1.5rem 1.25rem 0.75rem;
     pointer-events: none;
 
@@ -127,7 +127,7 @@
 
     .val-galleria-caption-text {
       font-size: 0.875rem;
-      color: #cbd5e1;
+      color: var(--val-galleria-caption-text-color, #cbd5e1);
       margin: 0;
     }
   }
@@ -154,18 +154,18 @@
       width: 0.75rem;
       height: 0.75rem;
       border-radius: 50%;
-      background-color: rgba(255, 255, 255, 0.4);
+      background-color: var(--val-galleria-indicator-bg, rgba(255, 255, 255, 0.4));
       border: none;
       cursor: pointer;
       transition: all 0.2s ease;
       padding: 0;
 
       &:hover {
-        background-color: rgba(255, 255, 255, 0.75);
+        background-color: var(--val-galleria-indicator-hover-bg, rgba(255, 255, 255, 0.75));
       }
 
       &.val-galleria-indicator-active {
-        background-color: var(--val-primary, #0066ff);
+        background-color: var(--val-galleria-indicator-active-bg, var(--val-primary, #0066ff));
         transform: scale(1.25);
       }
     }
@@ -176,7 +176,7 @@
     display: flex;
     align-items: center;
     padding: 0.5rem;
-    background-color: var(--val-surface-card, #ffffff);
+    background-color: var(--val-galleria-thumbnail-wrapper-bg, var(--val-surface-card, #ffffff));
     position: relative;
     overflow: hidden;
 
@@ -219,7 +219,7 @@
 
     &.val-galleria-thumbnail-active {
       opacity: 1;
-      border-color: var(--val-primary, #0066ff);
+      border-color: var(--val-galleria-thumbnail-active-border-color, var(--val-primary, #0066ff));
       box-shadow: 0 0 0 2px rgba(0, 102, 255, 0.2);
     }
 
@@ -241,14 +241,14 @@
     border-radius: 50%;
     background: transparent;
     border: none;
-    color: var(--val-text-color, #334155);
+    color: var(--val-galleria-thumb-nav-color, var(--val-text-color, #334155));
     cursor: pointer;
     transition: all 0.15s ease;
     flex-shrink: 0;
 
     &:hover:not(:disabled) {
-      background-color: var(--val-surface-hover, #f1f5f9);
-      color: var(--val-primary, #0066ff);
+      background-color: var(--val-galleria-thumb-nav-hover-bg, var(--val-surface-hover, #f1f5f9));
+      color: var(--val-galleria-thumb-nav-hover-color, var(--val-primary, #0066ff));
     }
 
     &:disabled {
@@ -265,7 +265,7 @@
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: rgba(15, 23, 42, 0.92);
+  background-color: var(--val-galleria-mask-bg, rgba(15, 23, 42, 0.92));
   backdrop-filter: blur(8px);
   z-index: 9999;
   display: flex;
@@ -285,15 +285,15 @@
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.15);
-    color: #ffffff;
+    background: var(--val-galleria-close-bg, rgba(255, 255, 255, 0.15));
+    color: var(--val-galleria-close-color, #ffffff);
     border: none;
     cursor: pointer;
     z-index: 10001;
     transition: all 0.2s ease;
 
     &:hover {
-      background: rgba(239, 68, 68, 0.8);
+      background: var(--val-galleria-close-hover-bg, rgba(239, 68, 68, 0.8));
       transform: scale(1.1);
     }
   }

@@ -99,7 +99,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
       height: calc(100vh - 140px);
       overflow-y: auto;
       padding-right: 1rem;
-      border-right: 1px solid #f1f5f9;
+      border-right: 1px solid var(--val-surface-border, #f1f5f9);
     }
     .nav {
       display: flex;
@@ -118,13 +118,13 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
     .nav-item {
       padding: 0.5rem 0.75rem;
       border-radius: var(--radius-sm);
-      color: #475569;
+      color: var(--val-text-color, #475569);
       text-decoration: none;
       font-size: 0.9375rem;
       transition: all 0.2s;
       
       &:hover {
-        background-color: #f8fafc;
+        background-color: var(--val-surface-ground, #f8fafc);
         color: var(--val-primary);
       }
       &.active {

@@ -53,12 +53,12 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
                 </div>
                 <div>
                   <h4 style="margin: 0; font-size: 0.9375rem;">Jane Doe</h4>
-                  <span style="font-size: 0.75rem; color: #64748b;">jane.doe&#64;example.com</span>
+                  <span style="font-size: 0.75rem; color: var(--val-text-muted, #64748b);">jane.doe&#64;example.com</span>
                 </div>
               </div>
-              <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 0;" />
+              <hr style="border: none; border-top: 1px solid var(--val-surface-border, #e2e8f0); margin: 0;" />
               <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span style="font-size: 0.8125rem; color: #475569;">Rol:</span>
+                <span style="font-size: 0.8125rem; color: var(--val-text-color, #475569);">Rol:</span>
                 <val-badge value="Administrador" severity="primary" size="sm"></val-badge>
               </div>
               <val-button size="sm" variant="outline-primary" (click)="userPopover.close()">Cerrar Perfil</val-button>
@@ -90,7 +90,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           </val-confirm-popup>
 
           @if (lastActionMessage) {
-            <span style="font-size: 0.875rem; color: #475569; font-weight: 500; background: #f8fafc; padding: 6px 12px; border-radius: 6px; border: 1px solid #e2e8f0; display: inline-flex; align-items: center; gap: 6px;">
+            <span style="font-size: 0.875rem; color: var(--val-text-color, #475569); font-weight: 500; background: var(--val-surface-ground, #f8fafc); padding: 6px 12px; border-radius: 6px; border: 1px solid var(--val-surface-border, #e2e8f0); display: inline-flex; align-items: center; gap: 6px;">
               <val-icon name="info" size="sm" color="primary"></val-icon>
               Estado: {{ lastActionMessage }}
             </span>

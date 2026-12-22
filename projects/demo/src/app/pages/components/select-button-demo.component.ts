@@ -30,7 +30,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             optionValue="value">
           </val-select-button>
 
-          <div style="margin-top: 1rem; font-size: 0.875rem; color: #475569;">
+          <div style="margin-top: 1rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             <strong>Método seleccionado:</strong> {{ selectedPayment || 'Ninguno' }}
           </div>
         </div>
@@ -49,7 +49,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
             [multiple]="true">
           </val-select-button>
 
-          <div style="margin-top: 1rem; font-size: 0.875rem; color: #475569;">
+          <div style="margin-top: 1rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             <strong>Alineaciones activas:</strong> {{ selectedAlignments | json }}
           </div>
         </div>
@@ -70,7 +70,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
               onIcon="bell"
               offIcon="bell-off">
             </val-toggle-button>
-            <div style="margin-top: 0.5rem; font-size: 0.8125rem; color: #64748b;">
+            <div style="margin-top: 0.5rem; font-size: 0.8125rem; color: var(--val-text-muted, #64748b);">
               Estado: {{ isNotificationsEnabled }}
             </div>
           </div>
@@ -83,7 +83,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
               onIcon="heart"
               offIcon="heart">
             </val-toggle-button>
-            <div style="margin-top: 0.5rem; font-size: 0.8125rem; color: #64748b;">
+            <div style="margin-top: 0.5rem; font-size: 0.8125rem; color: var(--val-text-muted, #64748b);">
               Estado: {{ isFavorite }}
             </div>
           </div>

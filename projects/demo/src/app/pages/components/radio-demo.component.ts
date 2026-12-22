@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty } from '../../shared/doc-code/doc-api
         [ts]="radioTs">
         <div>
           <val-radio-group [options]="options" [(ngModel)]="selectedValue"></val-radio-group>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Valor seleccionado: <b>Opción {{ selectedValue }}</b>
           </p>
         </div>

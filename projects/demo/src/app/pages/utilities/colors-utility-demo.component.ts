@@ -64,12 +64,12 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
@@ -121,7 +121,7 @@ export class ColorsUtilityDemoComponent {
     { name: 'val-bg-danger', css: 'background-color: var(--val-danger) !important', description: 'Fondo rojo de peligro/error', responsive: true },
     { name: 'val-bg-warning', css: 'background-color: var(--val-warning) !important', description: 'Fondo amarillo de advertencia', responsive: true },
     { name: 'val-bg-info', css: 'background-color: var(--val-info) !important', description: 'Fondo azul informativo', responsive: true },
-    { name: 'val-bg-light', css: 'background-color: #f8f9fa !important', description: 'Fondo neutro claro suave', responsive: false },
+    { name: 'val-bg-light', css: 'background-color: var(--val-bg-light, #f8f9fa) !important', description: 'Fondo neutro claro suave', responsive: false },
     { name: 'val-border-primary', css: 'border-color: var(--val-primary) !important', description: 'Borde de color primario', responsive: true },
     { name: 'val-border-danger', css: 'border-color: var(--val-danger) !important', description: 'Borde de color de peligro', responsive: true },
     { name: 'val-border-success', css: 'border-color: var(--val-success) !important', description: 'Borde de color de éxito', responsive: true }

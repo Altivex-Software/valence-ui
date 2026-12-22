@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="sliderTs">
         <div style="max-width: 400px;">
           <val-slider [(ngModel)]="value"></val-slider>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Valor actual: <b>{{ value }}%</b>
           </p>
         </div>
@@ -36,7 +36,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="sliderTs">
         <div style="max-width: 400px;">
           <val-slider [min]="0" [max]="10" [step]="0.5" [(ngModel)]="valueStep"></val-slider>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Valor con paso 0.5: <b>{{ valueStep }}</b>
           </p>
         </div>

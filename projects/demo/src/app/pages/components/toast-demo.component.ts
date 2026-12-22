@@ -23,7 +23,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="toastTs">
         <div style="display: flex; flex-direction: column; gap: 1rem;">
           <div>
-            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.5rem; color: #64748b;">Standard</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--val-text-muted, #64748b);">Standard</span>
             <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
               <val-button label="Success" variant="success" (onClick)="show('success', 'Completado', 'La tarea se guardó con éxito')"></val-button>
               <val-button label="Info" variant="info" (onClick)="show('info', 'Información', 'Tienes un mensaje nuevo')"></val-button>
@@ -31,7 +31,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
           </div>
 
           <div>
-            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.5rem; color: #64748b;">Filled</span>
+            <span style="display: block; font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--val-text-muted, #64748b);">Filled</span>
             <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
               <val-button label="Success Filled" variant="success" (onClick)="show('success', 'Completado', 'La tarea se guardó con éxito', 'filled')"></val-button>
               <val-button label="Warning Filled" variant="warning" (onClick)="show('warn', 'Aviso', 'Cuidado con esta acción', 'filled')"></val-button>

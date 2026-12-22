@@ -17,12 +17,12 @@
   }
 
   // Severities
-  &-primary .val-progress-spinner-circle { stroke: #3b82f6; }
-  &-secondary .val-progress-spinner-circle { stroke: #64748b; }
-  &-success .val-progress-spinner-circle { stroke: #22c55e; }
-  &-danger .val-progress-spinner-circle { stroke: #ef4444; }
-  &-warning .val-progress-spinner-circle { stroke: #f59e0b; }
-  &-info .val-progress-spinner-circle { stroke: #06b6d4; }
+  &-primary .val-progress-spinner-circle { stroke: var(--val-progress-spinner-primary-color, #3b82f6); }
+  &-secondary .val-progress-spinner-circle { stroke: var(--val-progress-spinner-secondary-color, #64748b); }
+  &-success .val-progress-spinner-circle { stroke: var(--val-progress-spinner-success-color, #22c55e); }
+  &-danger .val-progress-spinner-circle { stroke: var(--val-progress-spinner-danger-color, #ef4444); }
+  &-warning .val-progress-spinner-circle { stroke: var(--val-progress-spinner-warning-color, #f59e0b); }
+  &-info .val-progress-spinner-circle { stroke: var(--val-progress-spinner-info-color, #06b6d4); }
 }
 
 @keyframes val-spinner-rotate {

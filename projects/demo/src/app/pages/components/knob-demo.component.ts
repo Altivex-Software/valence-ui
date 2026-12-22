@@ -22,7 +22,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [ts]="knobTs">
         <div style="display: flex; flex-direction: column; align-items: center;">
           <val-knob [(ngModel)]="value" label="Temperatura" unit="°C"></val-knob>
-          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: #475569;">Valor actual: <b>{{ value }}°C</b></p>
+          <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">Valor actual: <b>{{ value }}°C</b></p>
         </div>
       </app-doc-code>
 

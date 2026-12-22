@@ -19,8 +19,8 @@ val-speed-dial,
   min-width: 50px !important;
   min-height: 50px !important;
   border-radius: 50% !important;
-  background-color: #0f172a !important;
-  color: #ffffff !important;
+  background-color: var(--val-speed-dial-bg, #0f172a) !important;
+  color: var(--val-speed-dial-color, #ffffff) !important;
   border: none !important;
   outline: none !important;
   box-shadow: 0 6px 16px -2px rgba(15, 23, 42, 0.35), 0 3px 6px -2px rgba(15, 23, 42, 0.2) !important;
@@ -37,7 +37,7 @@ val-speed-dial,
 
   &:hover:not(:disabled) {
     transform: scale(1.08) !important;
-    background-color: #1e293b !important;
+    background-color: var(--val-speed-dial-hover-bg, #1e293b) !important;
     box-shadow: 0 10px 22px -3px rgba(15, 23, 42, 0.45) !important;
   }
 
@@ -53,24 +53,24 @@ val-speed-dial,
 }
 
 /* Color Presets for FAB */
-.val-speed-dial-primary .val-speed-dial-button { background-color: var(--val-primary, #2563eb) !important; }
-.val-speed-dial-success .val-speed-dial-button { background-color: #10b981 !important; }
-.val-speed-dial-warning .val-speed-dial-button { background-color: #f59e0b !important; }
-.val-speed-dial-danger .val-speed-dial-button  { background-color: #ef4444 !important; }
-.val-speed-dial-info .val-speed-dial-button    { background-color: #06b6d4 !important; }
-.val-speed-dial-orange .val-speed-dial-button  { background-color: #f97316 !important; }
+.val-speed-dial-primary .val-speed-dial-button { background-color: var(--val-speed-dial-primary-bg, var(--val-primary, #2563eb)) !important; }
+.val-speed-dial-success .val-speed-dial-button { background-color: var(--val-speed-dial-success-bg, #10b981) !important; }
+.val-speed-dial-warning .val-speed-dial-button { background-color: var(--val-speed-dial-warning-bg, #f59e0b) !important; }
+.val-speed-dial-danger .val-speed-dial-button  { background-color: var(--val-speed-dial-danger-bg, #ef4444) !important; }
+.val-speed-dial-info .val-speed-dial-button    { background-color: var(--val-speed-dial-info-bg, #06b6d4) !important; }
+.val-speed-dial-orange .val-speed-dial-button  { background-color: var(--val-speed-dial-orange-bg, #f97316) !important; }
 
 .val-speed-dial-icon {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  color: #ffffff !important;
+  color: var(--val-speed-dial-icon-color, #ffffff) !important;
   line-height: 1 !important;
   transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
 
   val-icon, svg {
-    color: #ffffff !important;
-    stroke: #ffffff !important;
+    color: var(--val-speed-dial-icon-color, #ffffff) !important;
+    stroke: var(--val-speed-dial-icon-stroke, #ffffff) !important;
   }
 }
 
@@ -203,9 +203,9 @@ val-speed-dial,
   min-width: 40px !important;
   min-height: 40px !important;
   border-radius: 50% !important;
-  background-color: var(--val-surface-card, #ffffff) !important;
-  color: #334155 !important;
-  border: 1px solid var(--val-surface-border, #e2e8f0) !important;
+  background-color: var(--val-speed-dial-action-bg, var(--val-surface-card, #ffffff)) !important;
+  color: var(--val-speed-dial-action-color, #334155) !important;
+  border: 1px solid var(--val-speed-dial-action-border-color, var(--val-surface-border, #e2e8f0)) !important;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05) !important;
   display: inline-flex !important;
   align-items: center !important;
@@ -220,9 +220,9 @@ val-speed-dial,
   appearance: none !important;
 
   &:hover:not(:disabled) {
-    background-color: var(--val-primary-50, #f8fafc) !important;
-    color: var(--val-primary-600, #0f172a) !important;
-    border-color: #cbd5e1 !important;
+    background-color: var(--val-speed-dial-action-hover-bg, var(--val-primary-50, #f8fafc)) !important;
+    color: var(--val-speed-dial-action-hover-color, var(--val-primary-600, #0f172a)) !important;
+    border-color: var(--val-speed-dial-action-hover-border-color, #cbd5e1) !important;
     transform: scale(1.12) !important;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12) !important;
   }
@@ -252,12 +252,12 @@ val-speed-dial,
   transform: translateY(-50%) !important;
   font-size: 0.8125rem !important;
   font-weight: 500 !important;
-  color: var(--val-text-color, #1e293b) !important;
-  background-color: var(--val-surface-card, #ffffff) !important;
+  color: var(--val-speed-dial-label-color, var(--val-text-color, #1e293b)) !important;
+  background-color: var(--val-speed-dial-label-bg, var(--val-surface-card, #ffffff)) !important;
   padding: 5px 12px !important;
   border-radius: 6px !important;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
-  border: 1px solid var(--val-surface-border, #e2e8f0) !important;
+  border: 1px solid var(--val-speed-dial-label-border-color, var(--val-surface-border, #e2e8f0)) !important;
   white-space: nowrap !important;
   cursor: pointer !important;
   letter-spacing: 0.01em !important;
@@ -265,16 +265,16 @@ val-speed-dial,
   transition: all 0.15s ease !important;
 
   &:hover {
-    background-color: var(--val-primary-50, #f8fafc) !important;
-    color: var(--val-primary-600, #0f172a) !important;
+    background-color: var(--val-speed-dial-label-hover-bg, var(--val-primary-50, #f8fafc)) !important;
+    color: var(--val-speed-dial-label-hover-color, var(--val-primary-600, #0f172a)) !important;
   }
 }
 
 /* Hover Tooltip Popup */
 .val-speed-dial-tooltip {
   position: absolute !important;
-  background: #0f172a !important;
-  color: #ffffff !important;
+  background: var(--val-speed-dial-tooltip-bg, #0f172a) !important;
+  color: var(--val-speed-dial-tooltip-color, #ffffff) !important;
   font-size: 0.75rem !important;
   font-weight: 500 !important;
   padding: 5px 10px !important;
@@ -336,7 +336,7 @@ val-speed-dial,
 .val-speed-dial-mask {
   position: fixed !important;
   inset: 0 !important;
-  background: rgba(15, 23, 42, 0.4) !important;
+  background: var(--val-speed-dial-mask-bg, rgba(15, 23, 42, 0.4)) !important;
   backdrop-filter: blur(3px) !important;
   z-index: 99 !important;
   animation: valSpeedDialMaskFade 0.2s ease-out !important;

@@ -39,7 +39,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
 
         <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 500px; margin-bottom: 1.5rem;">
           <div>
-            <label style="font-size: 0.875rem; font-weight: 600; color: #475569;">Progreso Determinado Dinámico ({{ progressValue }}%)</label>
+            <label style="font-size: 0.875rem; font-weight: 600; color: var(--val-text-color, #475569);">Progreso Determinado Dinámico ({{ progressValue }}%)</label>
             <val-progress-bar [value]="progressValue" severity="primary"></val-progress-bar>
           </div>
 
@@ -49,7 +49,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           </div>
 
           <div>
-            <label style="font-size: 0.875rem; font-weight: 600; color: #475569;">Severidades de Progreso</label>
+            <label style="font-size: 0.875rem; font-weight: 600; color: var(--val-text-color, #475569);">Severidades de Progreso</label>
             <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
               <val-progress-bar [value]="80" severity="success"></val-progress-bar>
               <val-progress-bar [value]="45" severity="warning"></val-progress-bar>
@@ -58,7 +58,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           </div>
 
           <div>
-            <label style="font-size: 0.875rem; font-weight: 600; color: #475569;">Carga Indeterminada (Loop)</label>
+            <label style="font-size: 0.875rem; font-weight: 600; color: var(--val-text-color, #475569);">Carga Indeterminada (Loop)</label>
             <val-progress-bar mode="indeterminate" severity="info" style="margin-top: 0.5rem;"></val-progress-bar>
           </div>
         </div>
@@ -137,7 +137,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           <val-card style="max-width: 450px;">
             <div style="padding: 1.5rem;">
               <h3 style="margin-top: 0;">Detalles de la Cuenta</h3>
-              <p style="color: #64748b; font-size: 0.875rem;">
+              <p style="color: var(--val-text-muted, #64748b); font-size: 0.875rem;">
                 Esta sección simula un área bloqueada cuando se envían peticiones a la API.
               </p>
               <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">

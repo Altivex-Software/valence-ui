@@ -20,7 +20,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [html]="basicHtml"
         [ts]="fieldsetTs">
         <val-fieldset legend="Datos de Contacto">
-          <p style="margin: 0; color: #475569;">
+          <p style="margin: 0; color: var(--val-text-color, #475569);">
             Agrupación estándar para organizar entradas relacionadas dentro de un formulario.
           </p>
         </val-fieldset>
@@ -33,7 +33,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [html]="toggleHtml"
         [ts]="fieldsetTs">
         <val-fieldset legend="Ajustes Avanzados" [toggleable]="true">
-          <p style="margin: 0; color: #475569;">
+          <p style="margin: 0; color: var(--val-text-color, #475569);">
             Esta sección puede colapsarse para mantener limpia la interfaz principal.
           </p>
         </val-fieldset>

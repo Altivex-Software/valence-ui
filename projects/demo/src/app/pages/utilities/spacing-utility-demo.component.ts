@@ -77,12 +77,12 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
@@ -99,13 +99,13 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
       text-align: center;
     }
     .val-item-box {
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       border: 1px solid #cbd5e1;
       padding: 0.5rem 1rem;
       border-radius: 4px;
       font-size: 0.8125rem;
       font-weight: 600;
-      color: #334155;
+      color: var(--val-text-color, #334155);
     }
   `]
 })

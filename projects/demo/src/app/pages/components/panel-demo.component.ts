@@ -27,7 +27,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [html]="panelHtml"
         [ts]="panelTs">
         <val-panel header="Ajustes de Cuenta" [toggleable]="true">
-          <p style="margin: 0; color: #475569;">
+          <p style="margin: 0; color: var(--val-text-color, #475569);">
             Los paneles pueden tener cabecera y ser colapsables para ahorrar espacio en interfaces con mucha información.
           </p>
         </val-panel>
@@ -40,7 +40,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [html]="fieldsetHtml"
         [ts]="panelTs">
         <val-fieldset legend="Información Personal" [toggleable]="true">
-          <p style="margin: 0; color: #475569;">
+          <p style="margin: 0; color: var(--val-text-color, #475569);">
             El fieldset permite estructurar visualmente bloques lógicos dentro de formularios extensos.
           </p>
         </val-fieldset>
@@ -53,9 +53,9 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         [html]="dividerHtml"
         [ts]="panelTs">
         <div>
-          <p style="margin: 0; color: #475569;">Sección Superior de la Información</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Sección Superior de la Información</p>
           <val-divider align="center">O CONTINÚA CON</val-divider>
-          <p style="margin: 0; color: #475569;">Sección Inferior de la Información</p>
+          <p style="margin: 0; color: var(--val-text-color, #475569);">Sección Inferior de la Información</p>
         </div>
       </app-doc-code>
 

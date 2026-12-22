@@ -10,8 +10,8 @@
 
 .val-context-menu-panel {
   position: fixed;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
+  background: var(--val-context-menu-bg, #ffffff);
+  border: 1px solid var(--val-context-menu-border-color, #e2e8f0);
   border-radius: 8px;
   padding: 4px 0;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
@@ -32,20 +32,20 @@
   gap: 8px;
   padding: 8px 12px;
   font-size: 0.875rem;
-  color: #1e293b;
+  color: var(--val-context-menu-color, #1e293b);
   cursor: pointer;
   transition: background 0.15s, color 0.15s;
 
   &:hover:not(.val-context-menu-item-disabled) {
-    background: #f1f5f9;
-    color: #0f172a;
+    background: var(--val-context-menu-hover-bg, #f1f5f9);
+    color: var(--val-context-menu-hover-color, #0f172a);
   }
 
   &-danger {
     color: #ef4444;
     &:hover:not(.val-context-menu-item-disabled) {
-      background: #fef2f2 !important;
-      color: #dc2626 !important;
+      background: var(--val-context-menu-danger-hover-bg, #fef2f2) !important;
+      color: var(--val-context-menu-danger-hover-color, #dc2626) !important;
     }
   }
 
@@ -57,7 +57,7 @@
 
 .val-context-menu-separator {
   height: 1px;
-  background: #e2e8f0;
+  background: var(--val-context-menu-border-color, #e2e8f0);
   margin: 4px 0;
 }
 

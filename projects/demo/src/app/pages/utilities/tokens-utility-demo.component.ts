@@ -76,12 +76,12 @@ import { DocCodeComponent } from '../../shared/doc-code/doc-code.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
@@ -95,8 +95,8 @@ import { DocCodeComponent } from '../../shared/doc-code/doc-code.component';
       margin-top: 2rem;
     }
     .val-token-card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 10px;
       padding: 1.5rem;
       box-shadow: 0 1px 3px rgba(0,0,0,0.03);
@@ -104,10 +104,10 @@ import { DocCodeComponent } from '../../shared/doc-code/doc-code.component';
     .val-token-card h4 {
       font-size: 1rem;
       font-weight: 700;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 1rem 0;
       padding-bottom: 0.5rem;
-      border-bottom: 1px solid #f1f5f9;
+      border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
     }
     .val-token-list {
       display: flex;
@@ -130,7 +130,7 @@ import { DocCodeComponent } from '../../shared/doc-code/doc-code.component';
       font-weight: 600;
     }
     .val-token-row span {
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       font-family: monospace;
       font-size: 0.75rem;
     }

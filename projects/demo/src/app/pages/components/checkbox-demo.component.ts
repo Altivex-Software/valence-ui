@@ -23,7 +23,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from '../../shared/doc-co
         <div style="display: flex; flex-direction: column; gap: 1rem;">
           <val-checkbox label="Acepto los términos y condiciones" [(checked)]="terms"></val-checkbox>
           <val-checkbox label="Recibir boletín semanal (Deshabilitado)" [(checked)]="news" [disabled]="true"></val-checkbox>
-          <p style="margin-top: 0.5rem; font-size: 0.875rem; color: #475569;">
+          <p style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--val-text-color, #475569);">
             Estado términos: <b>{{ terms ? 'Aceptado' : 'Pendiente' }}</b>
           </p>
         </div>

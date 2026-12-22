@@ -99,8 +99,8 @@ export interface UtilityClass {
   `,
   styles: [`
     .val-table-wrapper {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
+      background: var(--val-surface-card, #ffffff);
+      border: 1px solid var(--val-surface-border, #e2e8f0);
       border-radius: 12px;
       overflow: hidden;
       margin: 2rem 0;
@@ -111,15 +111,15 @@ export interface UtilityClass {
       justify-content: space-between;
       align-items: center;
       padding: 1rem 1.25rem;
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
+      background: var(--val-surface-ground, #f8fafc);
+      border-bottom: 1px solid var(--val-surface-border, #e2e8f0);
       gap: 1rem;
       flex-wrap: wrap;
     }
     .val-table-title {
       font-size: 1rem;
       font-weight: 700;
-      color: #1e293b;
+      color: var(--val-text-color, #1e293b);
       margin: 0;
     }
     .val-search-box {
@@ -158,18 +158,18 @@ export interface UtilityClass {
     }
     .val-class-table th {
       padding: 0.75rem 1rem;
-      background: #f8fafc;
-      color: #475569;
+      background: var(--val-surface-ground, #f8fafc);
+      color: var(--val-text-color, #475569);
       font-weight: 600;
       font-size: 0.8125rem;
-      border-bottom: 1px solid #e2e8f0;
+      border-bottom: 1px solid var(--val-surface-border, #e2e8f0);
       text-transform: uppercase;
       letter-spacing: 0.03em;
     }
     .val-class-table td {
       padding: 0.75rem 1rem;
-      border-bottom: 1px solid #f1f5f9;
-      color: #334155;
+      border-bottom: 1px solid var(--val-surface-border, #f1f5f9);
+      color: var(--val-text-color, #334155);
       vertical-align: middle;
     }
     .val-class-table tr:hover td {
@@ -206,14 +206,14 @@ export interface UtilityClass {
     }
     .val-desc-cell {
       font-size: 0.8125rem;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
     }
     .val-copy-btn {
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       border: 1px solid #cbd5e1;
       border-radius: 4px;
       padding: 4px 6px;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -221,7 +221,7 @@ export interface UtilityClass {
       transition: all 0.15s;
     }
     .val-copy-btn:hover {
-      background: #f8fafc;
+      background: var(--val-surface-ground, #f8fafc);
       color: var(--val-primary, #0066ff);
       border-color: var(--val-primary, #0066ff);
     }
@@ -233,7 +233,7 @@ export interface UtilityClass {
     .val-empty {
       padding: 2rem !important;
       text-align: center;
-      color: #64748b;
+      color: var(--val-text-muted, #64748b);
     }
     .val-toast {
       position: fixed;

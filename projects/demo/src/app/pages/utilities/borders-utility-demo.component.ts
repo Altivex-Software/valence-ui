@@ -70,12 +70,12 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-page-title {
       font-size: 2rem;
       font-weight: 800;
-      color: #0f172a;
+      color: var(--val-text-color, #0f172a);
       margin: 0 0 0.5rem 0;
     }
     .val-page-subtitle {
       font-size: 1rem;
-      color: #475569;
+      color: var(--val-text-color, #475569);
       margin: 0 0 2rem 0;
       line-height: 1.6;
     }
@@ -85,13 +85,13 @@ import { UtilityTableComponent, UtilityClass } from './utility-table.component';
     .val-preview-card {
       width: 150px;
       height: 80px;
-      background: #ffffff;
+      background: var(--val-surface-card, #ffffff);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 0.75rem;
       font-weight: 600;
-      color: #334155;
+      color: var(--val-text-color, #334155);
       text-align: center;
     }
     .val-circle-card {
