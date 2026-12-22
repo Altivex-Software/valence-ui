@@ -3,8 +3,8 @@
   align-items: center;
   justify-content: center;
   padding: 0.75rem 1rem;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background: var(--val-paginator-bg, #f8fafc);
+  border: 1px solid var(--val-paginator-border-color, #e2e8f0);
   border-radius: 0 0 8px 8px;
   gap: 0.25rem;
   flex-wrap: wrap;
@@ -19,14 +19,14 @@
     background: transparent;
     border: none;
     border-radius: 6px;
-    color: #64748b;
+    color: var(--val-paginator-color, #64748b);
     cursor: pointer;
     transition: all 0.2s;
     font-size: 0.875rem;
 
     &:hover:not(:disabled) {
-      background: #f1f5f9;
-      color: #334155;
+      background: var(--val-paginator-hover-bg, #f1f5f9);
+      color: var(--val-paginator-hover-color, #334155);
     }
 
     &:disabled {
@@ -41,8 +41,8 @@
   }
 
   &-page-active {
-    background: #eff6ff !important;
-    color: #3b82f6 !important;
+    background: var(--val-paginator-active-bg, #eff6ff) !important;
+    color: var(--val-paginator-active-color, #3b82f6) !important;
     font-weight: 600;
   }
 
@@ -54,7 +54,7 @@
   &-current {
     margin-left: auto;
     font-size: 0.875rem;
-    color: #94a3b8;
+    color: var(--val-paginator-current-color, #94a3b8);
   }
 
   &-rpp-wrapper {

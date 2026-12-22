@@ -132,7 +132,7 @@ and derives every component color from them. It never sets `--val-primary`.
 To change a theme color, use the theme class (`:root.val-theme-dark { --val-bg-color: #101014; }`):
 it outranks `html:root`, so colors set only in `html:root` do not reach a themed page.
 
-Fully themed: inputs, form field, table, tag, toast, dialog, dropdown and tabs. The theme also sets the
+Fully themed: inputs, form field, table, tag, toast, dialog, dropdown, tabs, card, checkbox and paginator. The theme also sets the
 shared surface and text variables, so other components follow it where they read them; colors they write by
 hand stay as they are. Check each screen in dark before shipping it.
 

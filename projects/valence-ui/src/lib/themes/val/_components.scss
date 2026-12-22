@@ -69,6 +69,23 @@
   --val-dropdown-item-hover-bg: var(--val-disabled-bg);
   --val-dropdown-item-hover-color: var(--val-text-color);
 
+  --val-card-bg: var(--val-bg-color);
+  --val-card-border-color: var(--val-border-color);
+
+  --val-checkbox-bg: var(--val-bg-color);
+  --val-checkbox-border-color: var(--val-border-color);
+  --val-checkbox-disabled-bg: var(--val-disabled-bg);
+  --val-checkbox-label-color: var(--val-text-color);
+
+  --val-paginator-bg: var(--val-bg-color);
+  --val-paginator-border-color: var(--val-border-color);
+  --val-paginator-color: var(--val-text-hint);
+  --val-paginator-hover-bg: var(--val-disabled-bg);
+  --val-paginator-hover-color: var(--val-text-color);
+  --val-paginator-active-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
+  --val-paginator-active-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
+  --val-paginator-current-color: var(--val-text-muted);
+
   --val-tabs-border-color: var(--val-border-color);
   --val-tabs-nav-bg: var(--val-bg-color);
 }
