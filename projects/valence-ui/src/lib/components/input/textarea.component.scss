@@ -1,7 +1,7 @@
 .val-textarea-field {
   width: 100%;
   padding: 0.75rem;
-  font-size: var(--val-input-font-size, 1rem);
+  font-size: var(--val-input-font-size, var(--_font-size, 1rem));
   color: var(--val-text-color, #111827);
   background-color: var(--val-bg-color, #ffffff);
   border: 1px solid var(--val-border-color, #d1d5db);

@@ -1,0 +1,74 @@
+// Every component color, derived from the base colors of the theme. A theme only sets the base colors.
+@mixin component-colors {
+  // Surfaces read by val-form-field and other components.
+  --val-surface-card: var(--val-bg-color);
+  --val-surface-border: var(--val-border-color);
+  --val-surface-border-hover: var(--val-text-muted);
+  --val-surface-ground: var(--val-readonly-bg);
+  --val-surface-hover: var(--val-disabled-bg);
+  --val-surface-disabled: var(--val-disabled-bg);
+  --val-surface-secondary: var(--val-readonly-bg);
+  --val-bg-secondary: var(--val-readonly-bg);
+  --val-bg-tertiary: var(--val-disabled-bg);
+  --val-hover-bg: var(--val-disabled-bg);
+
+  // Text on those surfaces. --text-color is what the core styles put on body.
+  --val-text: var(--val-text-color);
+  --val-text-primary: var(--val-text-color);
+  --val-text-secondary: var(--val-text-hint);
+  --val-text-tertiary: var(--val-text-muted);
+  --text-color: var(--val-text-color);
+
+  --val-input-bg: var(--val-bg-color);
+  --val-input-color: var(--val-text-color);
+  --val-input-border-color: var(--val-border-color);
+  --val-input-label-color: var(--val-text-color);
+  --val-input-placeholder-color: var(--val-placeholder-color);
+
+  --val-table-bg: var(--val-bg-color);
+  --val-table-border-color: var(--val-border-color);
+  --val-table-row-border-color: var(--val-border-color);
+  --val-table-header-bg: var(--val-readonly-bg);
+  --val-table-header-color: var(--val-text-hint);
+  --val-table-header-hover-bg: var(--val-disabled-bg);
+  --val-table-header-hover-color: var(--val-text-color);
+  --val-table-cell-color: var(--val-text-color);
+  --val-table-row-hover-bg: var(--val-readonly-bg);
+  --val-table-selected-bg: color-mix(in srgb, var(--val-primary, #0066ff) 18%, var(--val-bg-color));
+  --val-table-selected-color: var(--val-text-color);
+  --val-table-selected-border-color: color-mix(in srgb, var(--val-primary, #0066ff) 40%, var(--val-bg-color));
+  --val-table-sort-active-color: var(--val-primary, #0066ff);
+  --val-table-empty-color: var(--val-text-muted);
+
+  --val-dialog-bg: var(--val-bg-color);
+  --val-dialog-color: var(--val-text-color);
+  --val-dialog-title-color: var(--val-text-color);
+  --val-dialog-border-color: var(--val-border-color);
+  --val-dialog-close-color: var(--val-text-hint);
+  --val-dialog-close-hover-bg: var(--val-disabled-bg);
+  --val-dialog-close-hover-color: var(--val-text-color);
+
+  --val-toast-bg: var(--val-bg-color);
+  --val-toast-detail-color: var(--val-text-hint);
+  --val-toast-close-color: var(--val-text-muted);
+  --val-toast-close-hover-color: var(--val-text-color);
+
+  --val-dropdown-bg: var(--val-bg-color);
+  --val-dropdown-label-bg: var(--val-bg-color);
+  --val-dropdown-filled-bg: var(--val-readonly-bg);
+  --val-dropdown-filled-hover-bg: var(--val-disabled-bg);
+  --val-dropdown-disabled-bg: var(--val-disabled-bg);
+  --val-dropdown-border-color: var(--val-border-color);
+  --val-dropdown-color: var(--val-text-color);
+  --val-dropdown-icon-color: var(--val-text-hint);
+  --val-dropdown-panel-bg: var(--val-bg-color);
+  --val-dropdown-panel-border-color: var(--val-border-color);
+  --val-dropdown-filter-bg: var(--val-readonly-bg);
+  --val-dropdown-filter-input-bg: var(--val-bg-color);
+  --val-dropdown-item-color: var(--val-text-color);
+  --val-dropdown-item-hover-bg: var(--val-disabled-bg);
+  --val-dropdown-item-hover-color: var(--val-text-color);
+
+  --val-tabs-border-color: var(--val-border-color);
+  --val-tabs-nav-bg: var(--val-bg-color);
+}

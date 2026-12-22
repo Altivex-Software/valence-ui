@@ -10,6 +10,8 @@
     "publish:lib": "npm run build:lib && cd dist/valence-ui && npm publish --access public",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "test:lib": "ng test valence-ui --watch=false --browsers=ChromeHeadless",
+    "check:colors": "node --test scripts/check-colors.test.mjs && node scripts/check-colors.mjs",
     "serve:ssr:demo": "node dist/demo/server/server.mjs"
   },
   "private": true,

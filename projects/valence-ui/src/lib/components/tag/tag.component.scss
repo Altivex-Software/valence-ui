@@ -2,11 +2,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.375rem;
-  padding: 0.25rem 0.625rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  border-radius: 6px;
+  gap: var(--val-tag-gap, 0.375rem);
+  padding: var(--val-tag-padding, 0.25rem 0.625rem);
+  font-size: var(--val-tag-font-size, 0.75rem);
+  font-weight: var(--val-tag-font-weight, 600);
+  border-radius: var(--val-tag-radius, 6px);
   line-height: 1;
 
   &-rounded {
@@ -38,10 +38,10 @@
   }
 
   // Severities
-  &-primary { background: #eff6ff; color: #1d4ed8; }
-  &-secondary { background: #f1f5f9; color: #475569; }
-  &-success { background: #f0fdf4; color: #15803d; }
-  &-danger { background: #fef2f2; color: #b91c1c; }
-  &-warning { background: #fffbeb; color: #b45309; }
-  &-info { background: #ecfeff; color: #0e7490; }
+  &-primary { background: var(--val-tag-primary-bg, #eff6ff); color: var(--val-tag-primary-color, #1d4ed8); }
+  &-secondary { background: var(--val-tag-secondary-bg, #f1f5f9); color: var(--val-tag-secondary-color, #475569); }
+  &-success { background: var(--val-tag-success-bg, #f0fdf4); color: var(--val-tag-success-color, #15803d); }
+  &-danger { background: var(--val-tag-danger-bg, #fef2f2); color: var(--val-tag-danger-color, #b91c1c); }
+  &-warning { background: var(--val-tag-warning-bg, #fffbeb); color: var(--val-tag-warning-color, #b45309); }
+  &-info { background: var(--val-tag-info-bg, #ecfeff); color: var(--val-tag-info-color, #0e7490); }
 }
