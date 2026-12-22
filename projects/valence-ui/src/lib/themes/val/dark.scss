@@ -18,6 +18,9 @@
 
   @include component-colors;
 
+  // A faded primary label almost disappears on a dark surface.
+  --val-tabs-inactive-opacity: 0.85;
+
   // Severity tags: a tint of the severity over the dark surface, with lighter text.
   --val-tag-primary-bg: color-mix(in srgb, var(--val-primary, #0066ff) 25%, var(--val-bg-color));
   --val-tag-primary-color: color-mix(in srgb, var(--val-primary, #0066ff) 45%, white);
