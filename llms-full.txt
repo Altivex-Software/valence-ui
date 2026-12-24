@@ -196,6 +196,7 @@ Scale: `0` (0), `1` (0.25rem), `2` (0.5rem), `3` (1rem), `4` (1.5rem), `5` (3rem
 * `val-step` takes `completed` (check when it is not the current step), `disabled` (cannot be chosen, skipped by the arrows), `optional` and `hint` (a line under the label).
 * `[showPanel]="false"` draws only the steps, as a `nav` list with `aria-current="step"`, for flows with one page per step.
 * `[manualSelection]="true"` only emits `stepSelect` when a header is chosen; the consumer changes `selectedIndex` (for example after saving).
+* `[showPanel]="false"` with `[headerNavigation]="false"` only shows the progress: the steps are not buttons and take no Tab stop.
 ```html
 <val-stepper ariaLabel="Steps" [showPanel]="false" [manualSelection]="true" [selectedIndex]="1" (stepSelect)="goTo($event)">
   <val-step label="Ingredients" [completed]="true" hint="Done"></val-step>
