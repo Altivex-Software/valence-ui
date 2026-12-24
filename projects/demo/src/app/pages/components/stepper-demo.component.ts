@@ -157,7 +157,7 @@ advance(): void {
     { name: 'headerNavigation', type: 'boolean', default: 'true', description: 'Permite elegir un paso desde su encabezado (clic, Enter o Espacio).' },
     { name: 'linear', type: 'boolean', default: 'true', description: 'Un paso posterior se abre solo cuando todos los anteriores están completos. Volver siempre se puede.' },
     { name: 'manualSelection', type: 'boolean', default: 'false', description: 'Al elegir un encabezado solo se emite stepSelect; quien usa el stepper cambia selectedIndex.' },
-    { name: 'showPanel', type: 'boolean', default: 'true', description: 'En false dibuja solo la lista de pasos (nav con aria-current), sin el contenido.' },
+    { name: 'showPanel', type: 'boolean', default: 'true', description: 'En false dibuja solo la lista de pasos (nav con aria-current), sin el contenido. Con headerNavigation en false, los pasos solo muestran el avance: no son botones ni paradas de Tab.' },
     { name: 'ariaLabel', type: 'string', default: '-', description: 'Nombre de la lista de pasos para lectores de pantalla.' },
     { name: 'optionalLabel', type: 'string', default: "'Optional'", description: 'Texto bajo un paso opcional.' },
     { name: 'val-step: completed / disabled / hint', type: 'boolean / boolean / string', default: 'false / false / -', description: 'Paso completo (muestra el check si no es el actual), paso que no se puede elegir, y una línea bajo la etiqueta.' }
