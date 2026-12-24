@@ -3,6 +3,7 @@ import { CommonModule } from "@angular/common";
 import { 
   ProgressBarComponent, 
   ProgressSpinnerComponent, 
+  SpinnerIndicatorDirective, 
   TagComponent, 
   BlockUIComponent, 
   ButtonComponent, 
@@ -18,6 +19,7 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
     CommonModule, 
     ProgressBarComponent, 
     ProgressSpinnerComponent, 
+    SpinnerIndicatorDirective, 
     TagComponent, 
     BlockUIComponent, 
     ButtonComponent, 
@@ -80,6 +82,13 @@ import { DocApiTableComponent, ApiProperty, ApiEvent } from "../../shared/doc-co
           <val-progress-spinner severity="success" size="2.5rem"></val-progress-spinner>
           <val-progress-spinner severity="warning" size="3rem" strokeWidth="6"></val-progress-spinner>
           <val-progress-spinner severity="danger" size="3.5rem"></val-progress-spinner>
+          <val-progress-spinner severity="info" size="3rem">
+            <svg valSpinnerIndicator viewBox="0 0 96 96" fill="none">
+              <circle cx="48" cy="48" r="12" fill="currentColor">
+                <animate attributeName="r" values="10;16;10" dur="1.2s" repeatCount="indefinite" />
+              </circle>
+            </svg>
+          </val-progress-spinner>
         </div>
 
         <app-doc-code 
@@ -190,7 +199,14 @@ export class FeedbackDemoComponent {
 
   spinnerHtml = `<val-progress-spinner severity="primary" size="2rem"></val-progress-spinner>
 <val-progress-spinner severity="success" size="2.5rem"></val-progress-spinner>
-<val-progress-spinner severity="warning" size="3rem" strokeWidth="6"></val-progress-spinner>`;
+<val-progress-spinner severity="warning" size="3rem" strokeWidth="6"></val-progress-spinner>
+
+<!-- Un indicador propio del proyecto: reemplaza el anillo, toma el tamaño y pinta con currentColor -->
+<val-progress-spinner severity="info" size="3rem">
+  <svg valSpinnerIndicator viewBox="0 0 96 96" fill="none">
+    <circle cx="48" cy="48" r="12" fill="currentColor" />
+  </svg>
+</val-progress-spinner>`;
 
   tagsHtml = `<val-tag value="Activo" severity="success" icon="check-circle"></val-tag>
 <val-tag [value]="tag" [rounded]="true" [removable]="true" (onRemove)="removeTag(tag)"></val-tag>`;
