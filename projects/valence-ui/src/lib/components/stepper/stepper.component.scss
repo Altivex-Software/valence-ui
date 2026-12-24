@@ -13,49 +13,58 @@
 
 .val-stepper__step-header {
   display: flex;
+  // A button: drop the browser's look and keep the text of the stepper.
+  background: none;
+  border: 0;
+  border-radius: var(--val-border-radius, 8px);
+  font: inherit;
+  color: inherit;
+  text-align: start;
   align-items: center;
   gap: 0.75rem;
+  min-height: 44px;
   cursor: pointer;
   padding: 0.5rem;
   user-select: none;
-  opacity: 0.6;
-  transition: opacity 0.2s, transform 0.2s;
+  transition: background-color 0.2s;
 
-  &--active {
-    opacity: 1;
-    .val-stepper__icon {
-      background-color: var(--val-stepper-active-icon-bg, var(--val-primary-color, #007bff));
-      color: var(--val-stepper-active-icon-color, white);
-      border-color: var(--val-stepper-active-icon-border-color, var(--val-primary-color, #007bff));
-      transform: scale(1.1);
-    }
-    .val-stepper__label {
-        font-weight: 600;
-        color: var(--val-stepper-active-label-color, var(--val-text-primary, #111));
-    }
+  &:hover:not(.val-stepper__step-header--disabled):not(.val-stepper__step-header--non-interactive) {
+    background-color: var(--val-stepper-hover-bg, var(--val-surface-hover, rgba(0, 0, 0, 0.04)));
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--val-stepper-focus-color, var(--val-primary-color, #007bff));
+    outline-offset: 2px;
   }
 
   &--completed {
-    opacity: 1;
-     .val-stepper__icon {
+    .val-stepper__icon {
       background-color: var(--val-stepper-completed-icon-bg, var(--val-success-color, #28a745));
       border-color: var(--val-stepper-completed-icon-border-color, var(--val-success-color, #28a745));
       color: var(--val-stepper-completed-icon-color, white);
     }
   }
 
+  // After "completed": the current step looks current even when it is completed.
+  &--active {
+    .val-stepper__icon {
+      background-color: var(--val-stepper-active-icon-bg, var(--val-primary-color, #007bff));
+      color: var(--val-stepper-active-icon-color, white);
+      border-color: var(--val-stepper-active-icon-border-color, var(--val-primary-color, #007bff));
+    }
+    .val-stepper__label {
+      font-weight: 600;
+      color: var(--val-stepper-active-label-color, var(--val-text-primary, #111));
+    }
+  }
+
   &--disabled {
     cursor: not-allowed;
-    opacity: 0.4;
+    opacity: 0.5;
   }
 
   &--non-interactive {
     cursor: default;
-    // Headers are not interactive.
-  }
-  
-  &:hover:not(&--disabled) {
-    opacity: 1;
   }
 }
 
@@ -71,7 +80,7 @@
   font-weight: 600;
   font-size: 0.9rem;
   color: var(--val-stepper-icon-color, var(--val-text-secondary, #666));
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   flex-shrink: 0;
 }
 
@@ -83,6 +92,11 @@
 .val-stepper__label {
   font-size: 1rem;
   color: var(--val-stepper-label-color, var(--val-text-secondary, #666));
+}
+
+.val-stepper__hint {
+    font-size: 0.75rem;
+    color: var(--val-stepper-hint-color, var(--val-text-secondary, #666));
 }
 
 .val-stepper__optional {
@@ -112,13 +126,31 @@
   width: 100%;
 }
 
-// Horizontal specific
-:host(.val-stepper--horizontal) {
-  .val-stepper__step-content {
-    position: absolute;
-    top: 0;
-    left: 0;
+// Without the panel: a list of steps.
+ol.val-stepper__header {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &.val-stepper__header--vertical {
+    flex-direction: column;
+    align-items: stretch;
   }
+}
+
+.val-stepper__list-item {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+
+  &:last-child {
+    flex: 0 0 auto;
+  }
+}
+
+:host(.val-stepper--no-panel) .val-stepper__header {
+  margin-bottom: 0;
 }
 
 // Vertical specific layout
