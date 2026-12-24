@@ -270,6 +270,12 @@ export class MyComp {
 
 #### `ProgressBarComponent` & `ProgressSpinnerComponent`
 * Determinate and indeterminate loading indicators.
+* `val-progress-spinner` draws a ring by default. A project can draw its own spinner by projecting an element with `valSpinnerIndicator` (import `SpinnerIndicatorDirective`): it replaces the ring, takes the `size` and paints with `currentColor`, which is the color of the `severity`. Its animation is the project's own.
+  ```html
+  <val-progress-spinner size="3rem">
+    <svg valSpinnerIndicator viewBox="0 0 96 96"><circle cx="48" cy="48" r="9" fill="currentColor" /></svg>
+  </val-progress-spinner>
+  ```
 
 #### `GalleriaComponent` & `CarouselComponent`
 * Responsive image gallery viewers and rotating carousels with autoplay.
