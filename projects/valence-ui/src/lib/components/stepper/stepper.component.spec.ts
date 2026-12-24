@@ -14,6 +14,7 @@ import { StepperComponent } from './stepper.component';
       [linear]="linear()"
       [manualSelection]="manual()"
       [showPanel]="panel()"
+      [headerNavigation]="navigation()"
       [(selectedIndex)]="selected"
       (stepSelect)="chosen.push($event)"
     >
@@ -30,6 +31,7 @@ class Host {
   readonly panel = signal(true);
   readonly payDisabled = signal(false);
   readonly firstDone = signal(true);
+  readonly navigation = signal(true);
   selected = 0;
   readonly chosen: number[] = [];
 }
@@ -191,5 +193,19 @@ describe('StepperComponent', () => {
     expect(headers().map((header) => header.getAttribute('aria-current'))).toEqual(['step', null, null]);
     expect(headers().map((header) => header.tabIndex)).toEqual([0, 0, 0]);
     expect(root().textContent).not.toContain('Uno');
+  });
+
+  it('without the panel nor header navigation only shows the progress: nothing to press or to tab to', () => {
+    open((host) => {
+      host.panel.set(false);
+      host.navigation.set(false);
+      host.selected = 1;
+    });
+    const items = [...root().querySelectorAll<HTMLElement>('nav ol > li .val-stepper__step-header')];
+
+    expect(root().querySelectorAll('button, a, [tabindex]').length).toBe(0);
+    expect(items.map((item) => item.getAttribute('aria-current'))).toEqual([null, 'step', null]);
+    expect(items[0].querySelector('val-icon')).not.toBeNull();
+    expect(items[1].textContent).toContain('Pago');
   });
 });
