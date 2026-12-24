@@ -190,7 +190,19 @@ Scale: `0` (0), `1` (0.25rem), `2` (0.5rem), `3` (1rem), `4` (1.5rem), `5` (3rem
 
 #### `StepperComponent` & `StepComponent`
 * Selectors: `val-stepper`, `val-step`
-* Linear or non-linear multi-step wizards with transition animations.
+* Linear or non-linear multi-step wizards. `[(selectedIndex)]` is two-way.
+* With `linear` (default), a later step opens only when every step before it is `completed`; going back is always allowed.
+* Keyboard: the headers are a WAI-ARIA tab list (one Tab stop, arrows, Home, End; Enter or Space choose). Name it with `ariaLabel`.
+* `val-step` takes `completed` (check when it is not the current step), `disabled` (cannot be chosen, skipped by the arrows), `optional` and `hint` (a line under the label).
+* `[showPanel]="false"` draws only the steps, as a `nav` list with `aria-current="step"`, for flows with one page per step.
+* `[manualSelection]="true"` only emits `stepSelect` when a header is chosen; the consumer changes `selectedIndex` (for example after saving).
+```html
+<val-stepper ariaLabel="Steps" [showPanel]="false" [manualSelection]="true" [selectedIndex]="1" (stepSelect)="goTo($event)">
+  <val-step label="Ingredients" [completed]="true" hint="Done"></val-step>
+  <val-step label="Preparation" hint="Current"></val-step>
+  <val-step label="Publish" [disabled]="true" hint="Pending"></val-step>
+</val-stepper>
+```
 
 #### `BreadcrumbComponent` (`val-breadcrumb`)
 * Hierarchical route trail navigation.
