@@ -16,7 +16,22 @@
     stroke-linecap: round;
   }
 
-  // Severities
+  // A project's own indicator fills the spinner and paints with currentColor.
+  &-indicator {
+    display: block;
+    height: 100%;
+    width: 100%;
+  }
+
+  // Severities: the ring uses the stroke, a project's indicator the color.
+  &-primary { color: var(--val-progress-spinner-primary-color, #3b82f6); }
+  &-secondary { color: var(--val-progress-spinner-secondary-color, #64748b); }
+  &-success { color: var(--val-progress-spinner-success-color, #22c55e); }
+  &-danger { color: var(--val-progress-spinner-danger-color, #ef4444); }
+  &-warning { color: var(--val-progress-spinner-warning-color, #f59e0b); }
+  &-info { color: var(--val-progress-spinner-info-color, #06b6d4); }
+
+  // Ring
   &-primary .val-progress-spinner-circle { stroke: var(--val-progress-spinner-primary-color, #3b82f6); }
   &-secondary .val-progress-spinner-circle { stroke: var(--val-progress-spinner-secondary-color, #64748b); }
   &-success .val-progress-spinner-circle { stroke: var(--val-progress-spinner-success-color, #22c55e); }
